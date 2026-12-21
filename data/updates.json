@@ -1,0 +1,4733 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-21T17:47:09+00:00",
+  "sources": {
+    "careem": {
+      "status": "ok"
+    },
+    "gomotive": {
+      "status": "ok"
+    },
+    "nysonian": {
+      "status": "ok"
+    },
+    "wppmedia": {
+      "status": "ok"
+    },
+    "banyancanopygroup": {
+      "status": "ok"
+    },
+    "jooble": {
+      "status": "ok"
+    },
+    "course:OpenLearn": {
+      "status": "failed"
+    },
+    "course:Microsoft Learn": {
+      "status": "unverified"
+    },
+    "course:IBM SkillsBuild": {
+      "status": "unverified"
+    },
+    "course:Harvard CS50": {
+      "status": "ok"
+    },
+    "course:DigiSkills": {
+      "status": "failed"
+    },
+    "course:Coursera": {
+      "status": "ok"
+    },
+    "course:edX": {
+      "status": "ok"
+    },
+    "course:FutureLearn": {
+      "status": "ok"
+    },
+    "course:Cisco Networking Academy": {
+      "status": "unverified"
+    },
+    "course:Google Developers": {
+      "status": "ok"
+    },
+    "course:freeCodeCamp": {
+      "status": "unverified"
+    },
+    "course:Alison": {
+      "status": "ok"
+    },
+    "course:Punjab Skills Development Fund": {
+      "status": "failed"
+    },
+    "course:Punjab TEVTA": {
+      "status": "unverified"
+    },
+    "technology:OpenAI": {
+      "status": "ok"
+    },
+    "technology:Google DeepMind": {
+      "status": "ok"
+    },
+    "technology:Google": {
+      "status": "ok"
+    },
+    "technology:GitHub Changelog": {
+      "status": "failed"
+    },
+    "technology:Microsoft Developer Blogs": {
+      "status": "ok"
+    },
+    "technology:Microsoft AI": {
+      "status": "failed"
+    },
+    "technology:NVIDIA": {
+      "status": "ok"
+    },
+    "technology:AWS What's New": {
+      "status": "ok"
+    },
+    "technology:Android Developers": {
+      "status": "failed"
+    },
+    "technology:Apple Newsroom": {
+      "status": "ok"
+    },
+    "technology:Cloudflare Blog": {
+      "status": "ok"
+    },
+    "technology:CISA Advisories": {
+      "status": "failed"
+    },
+    "technology:Mozilla Hacks": {
+      "status": "ok"
+    },
+    "technology:Hugging Face": {
+      "status": "ok"
+    },
+    "technology:TechCrunch": {
+      "status": "ok"
+    },
+    "event:https://www.pastic.gov.pk/TrainingsPortal/browse-trainings": {
+      "status": "ok"
+    },
+    "event:https://www.lums.edu.pk/events": {
+      "status": "unverified"
+    },
+    "event:https://www.pastic.gov.pk/TrainingsPortal/training/upcoming-workshop-series-on-cyber-security-in-the-digital-age-at-pastic-national-center-at-islamabad-from-16-january-2027-to-31-january-2027": {
+      "status": "ok"
+    },
+    "event:https://sited.ptut.edu.pk/dates-fees": {
+      "status": "ok"
+    },
+    "event:https://ww2.comsats.edu.pk/agenticventure/": {
+      "status": "failed"
+    },
+    "event:https://iqra.edu.pk/yic/": {
+      "status": "failed"
+    },
+    "event:https://symposium2027.lnh.edu.pk/": {
+      "status": "ok"
+    },
+    "event:https://sca.umt.edu.pk/GCACBM/home.aspx": {
+      "status": "unverified"
+    },
+    "event:https://icwees.nust.edu.pk/home/index/Registration.html": {
+      "status": "ok"
+    },
+    "event:https://innovate.ieee.org/free-webinars-from-ieee/": {
+      "status": "unverified"
+    },
+    "event:https://my.pec.org.pk/cpd/peb/training/59d6c066-c972-42a4-92d4-40132cffe4fc/": {
+      "status": "unverified"
+    },
+    "event:https://symposium2027.lnh.edu.pk/workshops/ws-data-analysis-made-easy-using-ai-tools-6v3v/flyer": {
+      "status": "unverified"
+    },
+    "event-university:lums.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:ucp.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:pu.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:uet.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:umt.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:uol.edu.pk": {
+      "status": "failed"
+    },
+    "event-university:gcu.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:fccollege.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:kinnaird.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:lcwu.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:bnu.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:itu.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:uvas.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:uhs.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:ue.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:qau.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:nust.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:pieas.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:comsats.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:nu.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:iiu.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:au.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:bahria.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:ndu.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:riphah.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:stmu.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:ist.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:uaf.edu.pk": {
+      "status": "failed"
+    },
+    "event-university:gcuf.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:bzu.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:iub.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:uettaxila.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:uog.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:ntu.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:pmc.edu.pk": {
+      "status": "failed"
+    },
+    "event-university:uok.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:aku.edu": {
+      "status": "unverified"
+    },
+    "event-university:iba.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:neduet.edu.pk": {
+      "status": "failed"
+    },
+    "event-university:duhs.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:szabist.edu.pk": {
+      "status": "failed"
+    },
+    "event-university:iba-suk.edu.pk": {
+      "status": "failed"
+    },
+    "event-university:muet.edu.pk": {
+      "status": "failed"
+    },
+    "event-university:uop.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:uetpeshawar.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:giki.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:kmu.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:hu.edu.pk": {
+      "status": "unverified"
+    },
+    "event-university:buitms.edu.pk": {
+      "status": "unverified"
+    },
+    "event-competition:Codeforces": {
+      "status": "ok"
+    },
+    "event-competition:CTFtime": {
+      "status": "ok"
+    },
+    "event-competition:AtCoder": {
+      "status": "ok"
+    },
+    "government-scheme:https://pmybals.pmyp.gov.pk/pmyphome/index": {
+      "status": "failed"
+    },
+    "government-scheme:https://laptop.pmyp.gov.pk/": {
+      "status": "failed"
+    },
+    "government-scheme:https://smu.punjab.gov.pk/projects": {
+      "status": "ok"
+    },
+    "government-scheme:https://phata.punjab.gov.pk/flagship-projects": {
+      "status": "unverified"
+    },
+    "government-scheme:https://agripunjab.punjab.gov.pk/": {
+      "status": "failed"
+    },
+    "government-scheme:https://sindhyouthcard.gos.pk/": {
+      "status": "ok"
+    },
+    "government-scheme:https://dgipr.kp.gov.pk/": {
+      "status": "unverified"
+    },
+    "government-scheme:https://balochistan.gov.pk/citizen-services/": {
+      "status": "unverified"
+    },
+    "government-scheme:https://digibizz.gob.pk/": {
+      "status": "ok"
+    },
+    "government-scheme:https://schemes.alfgb.gog.pk/public/": {
+      "status": "unverified"
+    },
+    "government-scheme:https://pmloans.pmyp.gov.pk/": {
+      "status": "failed"
+    },
+    "government-scheme:https://www.bisp.gov.pk/Detail/YTgzNjkxM2YtN2ViMC00MjA5LWI0MDMtNzM4ZWJmMGVlNzc5": {
+      "status": "ok"
+    },
+    "government-scheme:https://www.phata.punjab.gov.pk/apni-chhat-apna-ghar-program": {
+      "status": "failed"
+    },
+    "government-scheme:https://smu.punjab.gov.pk/apni-chat-apna-ghar-program": {
+      "status": "ok"
+    },
+    "government-scheme:https://sic.ajk.gov.pk/": {
+      "status": "unverified"
+    },
+    "university:lums.edu.pk": {
+      "status": "ok"
+    },
+    "university:ucp.edu.pk": {
+      "status": "ok"
+    },
+    "university:pu.edu.pk": {
+      "status": "ok"
+    },
+    "university:uet.edu.pk": {
+      "status": "ok"
+    },
+    "university:umt.edu.pk": {
+      "status": "ok"
+    },
+    "university:uol.edu.pk": {
+      "status": "no_admission_page_verified"
+    },
+    "university:gcu.edu.pk": {
+      "status": "ok"
+    },
+    "university:fccollege.edu.pk": {
+      "status": "ok"
+    },
+    "university:kinnaird.edu.pk": {
+      "status": "ok"
+    },
+    "university:lcwu.edu.pk": {
+      "status": "ok"
+    },
+    "university:bnu.edu.pk": {
+      "status": "ok"
+    },
+    "university:itu.edu.pk": {
+      "status": "ok"
+    },
+    "university:uvas.edu.pk": {
+      "status": "ok"
+    },
+    "university:uhs.edu.pk": {
+      "status": "ok"
+    },
+    "university:ue.edu.pk": {
+      "status": "ok"
+    },
+    "university:qau.edu.pk": {
+      "status": "ok"
+    },
+    "university:nust.edu.pk": {
+      "status": "ok"
+    },
+    "university:pieas.edu.pk": {
+      "status": "ok"
+    },
+    "university:comsats.edu.pk": {
+      "status": "ok"
+    },
+    "university:nu.edu.pk": {
+      "status": "ok"
+    },
+    "university:iiu.edu.pk": {
+      "status": "ok"
+    },
+    "university:au.edu.pk": {
+      "status": "ok"
+    },
+    "university:bahria.edu.pk": {
+      "status": "ok"
+    },
+    "university:ndu.edu.pk": {
+      "status": "ok"
+    },
+    "university:riphah.edu.pk": {
+      "status": "ok"
+    },
+    "university:stmu.edu.pk": {
+      "status": "ok"
+    },
+    "university:ist.edu.pk": {
+      "status": "ok"
+    },
+    "university:uaf.edu.pk": {
+      "status": "no_admission_page_verified"
+    },
+    "university:gcuf.edu.pk": {
+      "status": "ok"
+    },
+    "university:bzu.edu.pk": {
+      "status": "ok"
+    },
+    "university:iub.edu.pk": {
+      "status": "ok"
+    },
+    "university:uettaxila.edu.pk": {
+      "status": "ok"
+    },
+    "university:uog.edu.pk": {
+      "status": "ok"
+    },
+    "university:ntu.edu.pk": {
+      "status": "ok"
+    },
+    "university:pmc.edu.pk": {
+      "status": "no_admission_page_verified"
+    },
+    "university:uok.edu.pk": {
+      "status": "ok"
+    },
+    "university:aku.edu": {
+      "status": "ok"
+    },
+    "university:iba.edu.pk": {
+      "status": "ok"
+    },
+    "university:neduet.edu.pk": {
+      "status": "ok"
+    },
+    "university:duhs.edu.pk": {
+      "status": "ok"
+    },
+    "university:szabist.edu.pk": {
+      "status": "no_admission_page_verified"
+    },
+    "university:iba-suk.edu.pk": {
+      "status": "no_admission_page_verified"
+    },
+    "university:muet.edu.pk": {
+      "status": "ok"
+    },
+    "university:uop.edu.pk": {
+      "status": "ok"
+    },
+    "university:uetpeshawar.edu.pk": {
+      "status": "ok"
+    },
+    "university:giki.edu.pk": {
+      "status": "ok"
+    },
+    "university:kmu.edu.pk": {
+      "status": "ok"
+    },
+    "university:hu.edu.pk": {
+      "status": "ok"
+    },
+    "university:uob.edu.pk": {
+      "status": "disabled"
+    },
+    "university:buitms.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:lums.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:ucp.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:pu.edu.pk": {
+      "status": "no_scholarship_notice_verified"
+    },
+    "university-scholarship:uet.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:umt.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:uol.edu.pk": {
+      "status": "failed"
+    },
+    "university-scholarship:gcu.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:fccollege.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:kinnaird.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:lcwu.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:bnu.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:itu.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:uvas.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:uhs.edu.pk": {
+      "status": "no_scholarship_notice_verified"
+    },
+    "university-scholarship:ue.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:qau.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:nust.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:pieas.edu.pk": {
+      "status": "no_scholarship_notice_verified"
+    },
+    "university-scholarship:comsats.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:nu.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:iiu.edu.pk": {
+      "status": "no_scholarship_notice_verified"
+    },
+    "university-scholarship:au.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:bahria.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:ndu.edu.pk": {
+      "status": "no_scholarship_notice_verified"
+    },
+    "university-scholarship:riphah.edu.pk": {
+      "status": "no_scholarship_notice_verified"
+    },
+    "university-scholarship:stmu.edu.pk": {
+      "status": "no_scholarship_notice_verified"
+    },
+    "university-scholarship:ist.edu.pk": {
+      "status": "failed"
+    },
+    "university-scholarship:uaf.edu.pk": {
+      "status": "failed"
+    },
+    "university-scholarship:gcuf.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:bzu.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:iub.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:uettaxila.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:uog.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:ntu.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:pmc.edu.pk": {
+      "status": "failed"
+    },
+    "university-scholarship:uok.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:aku.edu": {
+      "status": "no_scholarship_notice_verified"
+    },
+    "university-scholarship:iba.edu.pk": {
+      "status": "no_scholarship_notice_verified"
+    },
+    "university-scholarship:neduet.edu.pk": {
+      "status": "failed"
+    },
+    "university-scholarship:duhs.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:szabist.edu.pk": {
+      "status": "failed"
+    },
+    "university-scholarship:iba-suk.edu.pk": {
+      "status": "failed"
+    },
+    "university-scholarship:muet.edu.pk": {
+      "status": "failed"
+    },
+    "university-scholarship:uop.edu.pk": {
+      "status": "no_scholarship_notice_verified"
+    },
+    "university-scholarship:uetpeshawar.edu.pk": {
+      "status": "no_scholarship_notice_verified"
+    },
+    "university-scholarship:giki.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:kmu.edu.pk": {
+      "status": "no_scholarship_notice_verified"
+    },
+    "university-scholarship:hu.edu.pk": {
+      "status": "no_scholarship_notice_verified"
+    },
+    "university-scholarship:uob.edu.pk": {
+      "status": "disabled"
+    },
+    "university-scholarship:buitms.edu.pk": {
+      "status": "ok"
+    },
+    "university-scholarship:fjwu.edu.pk": {
+      "status": "no_scholarship_notice_verified"
+    },
+    "university-scholarship:doecgb.gov.pk": {
+      "status": "ok"
+    },
+    "scholarship-discovery:Opportunities Circle": {
+      "status": "permission_required"
+    },
+    "scholarship-discovery:Ilmkidunya Scholarships": {
+      "status": "no_official_pages_verified"
+    },
+    "scholarship-discovery:Eduvision Scholarships": {
+      "status": "failed"
+    },
+    "scholarship-discovery:PakEduCareer": {
+      "status": "unverified_unreachable"
+    },
+    "scholarship-discovery:British Council GREAT Scholarships Pakistan": {
+      "status": "failed"
+    },
+    "scholarship-discovery:PMYP Digital Youth Hub": {
+      "status": "failed"
+    },
+    "scholarship-discovery:Punjab HED Scholarships": {
+      "status": "failed"
+    },
+    "scholarship-discovery:KPEF announcements": {
+      "status": "ok"
+    },
+    "scholarship-discovery:SEEF announcements": {
+      "status": "failed"
+    },
+    "scholarship-discovery:BEEF announcements": {
+      "status": "no_official_pages_verified"
+    },
+    "hec-active": {
+      "status": "failed"
+    },
+    "hec-loa": {
+      "status": "failed"
+    },
+    "hec-china": {
+      "status": "failed"
+    },
+    "hec-iub-official-mirror": {
+      "status": "ok"
+    },
+    "scholarship-provider:Punjab Honhaar": {
+      "status": "failed"
+    },
+    "scholarship-provider:Punjab HEC Honhaar university announcements": {
+      "status": "ok"
+    },
+    "scholarship-provider:USEFP Fulbright": {
+      "status": "ok"
+    },
+    "scholarship-provider:Chevening Pakistan": {
+      "status": "failed"
+    },
+    "scholarship-provider:Commonwealth scholarship via HEC": {
+      "status": "failed"
+    },
+    "scholarship-provider:Erasmus Mundus": {
+      "status": "ok"
+    },
+    "scholarship-provider:DAAD Pakistan": {
+      "status": "failed"
+    },
+    "scholarship-provider:Türkiye Scholarships": {
+      "status": "ok"
+    },
+    "scholarship-provider:Stipendium Hungaricum": {
+      "status": "ok"
+    },
+    "scholarship-provider:MEXT Japan": {
+      "status": "failed"
+    },
+    "scholarship-provider:Australia Awards Pakistan": {
+      "status": "ok"
+    },
+    "scholarship-provider:Islamic Development Bank": {
+      "status": "ok"
+    },
+    "scholarship-provider:ADB Japan Scholarship Program": {
+      "status": "failed"
+    },
+    "scholarship-provider:World Bank graduate scholarship programme": {
+      "status": "ok"
+    },
+    "scholarship-provider:PEEF": {
+      "status": "failed"
+    },
+    "scholarship-provider:University of Reading International PhD Studentships": {
+      "status": "ok"
+    },
+    "scholarship-provider:American University Emerging Global Leader Scholarship": {
+      "status": "failed"
+    },
+    "scholarship-provider:UCL GREAT Scholarship": {
+      "status": "ok"
+    },
+    "scholarship-provider:Monash Malaysia GEMS Scholarship": {
+      "status": "failed"
+    },
+    "scholarship-provider:Khyber Pakhtunkhwa Education Foundation": {
+      "status": "ok"
+    },
+    "scholarship-provider:Sindh Educational Endowment Fund": {
+      "status": "failed"
+    },
+    "scholarship-provider:Balochistan Education Endowment Fund": {
+      "status": "ok"
+    }
+  },
+  "items": [
+    {
+      "id": "course-011d4e54557ca82aa003bfef",
+      "category": "courses",
+      "title": "Doing Business in Web3",
+      "organization": "FutureLearn",
+      "url": "https://www.futurelearn.com/courses/doing-business-in-web3",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:41+00:00"
+    },
+    {
+      "id": "course-0448ca0cc77769d580578c80",
+      "category": "courses",
+      "title": "CS50’s Computer Science for Business",
+      "organization": "Harvard CS50",
+      "url": "https://cs50.harvard.edu/business/",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:34+00:00"
+    },
+    {
+      "id": "course-0c0c443f58cde012bce662f6",
+      "category": "courses",
+      "title": "Understanding Anxiety, Depression and CBT",
+      "organization": "FutureLearn",
+      "url": "https://www.futurelearn.com/courses/anxiety-depression-and-cbt",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:54+00:00"
+    },
+    {
+      "id": "course-0ee87e08004811f9aace38bf",
+      "category": "courses",
+      "title": "CS50’s Introduction to Programming with Python",
+      "organization": "Harvard CS50",
+      "url": "https://cs50.harvard.edu/python/",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-0ee989a2d33ed78e3db8522a",
+      "category": "courses",
+      "title": "Google AI Essentials Specialization",
+      "organization": "Coursera",
+      "url": "https://www.coursera.org/specializations/ai-essentials-google",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:39+00:00"
+    },
+    {
+      "id": "course-1267722dce6277c0cb732a0d",
+      "category": "courses",
+      "title": "This is CS50",
+      "organization": "Harvard CS50",
+      "url": "https://cs50.harvard.edu/x/",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-1d66f272c04b7fb17660e273",
+      "category": "courses",
+      "title": "Machine Learning Specialization",
+      "organization": "Coursera",
+      "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:40+00:00"
+    },
+    {
+      "id": "course-1f48def330eed703355e85b6",
+      "category": "courses",
+      "title": "Understanding Autism",
+      "organization": "FutureLearn",
+      "url": "https://www.futurelearn.com/courses/autism",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:49+00:00"
+    },
+    {
+      "id": "course-2180743c1fc50c81593d9afb",
+      "category": "courses",
+      "title": "Diploma in Interconnecting Cisco Networking Devices Part 1 (ICND1) v3 CCNA",
+      "organization": "Alison",
+      "url": "https://alison.com/course/interconnecting-cisco-networking-devices-part-1-icnd1-v3-ccna",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:39+00:00"
+    },
+    {
+      "id": "course-238d32c3a1e07422a631e497",
+      "category": "courses",
+      "title": "Google Project Management Professional Certificate",
+      "organization": "Coursera",
+      "url": "https://www.coursera.org/professional-certificates/google-project-management",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:36+00:00"
+    },
+    {
+      "id": "course-2474635aafbf9982ec991158",
+      "category": "courses",
+      "title": "CS50’s Introduction to Databases with SQL",
+      "organization": "Harvard CS50",
+      "url": "https://cs50.harvard.edu/sql/",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-2a80f89aef582bd0f4890a62",
+      "category": "courses",
+      "title": "Computer Science for Web Programming",
+      "organization": "edX",
+      "url": "https://www.edx.org/certificates/professional-certificate/harvardx-computer-science-for-web-programming",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:34+00:00"
+    },
+    {
+      "id": "course-2a9044cb9a1d33aa95bb4dc6",
+      "category": "courses",
+      "title": "CompTIA Security+ (Exam SYO-501)",
+      "organization": "Alison",
+      "url": "https://alison.com/course/comptia-security-exam-syo-501",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:37+00:00"
+    },
+    {
+      "id": "course-2f90ff6cb7b14d744ff93797",
+      "category": "courses",
+      "title": "Introduction to Cyber Security",
+      "organization": "FutureLearn",
+      "url": "https://www.futurelearn.com/courses/introduction-to-cyber-security",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:45+00:00"
+    },
+    {
+      "id": "course-32d6d6c4d89b45b95b6d7f09",
+      "category": "courses",
+      "title": "Digital Badges and Credentials: Making Skills Visible",
+      "organization": "FutureLearn",
+      "url": "https://www.futurelearn.com/courses/digital-badges-and-credentials-making-skills-visible",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:40+00:00"
+    },
+    {
+      "id": "course-3896aa481be1c28446bfd042",
+      "category": "courses",
+      "title": "CS50’s Introduction to Programming with R",
+      "organization": "Harvard CS50",
+      "url": "https://cs50.harvard.edu/r/",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-38e2dcd1b42e5d7ab2ef2fbd",
+      "category": "courses",
+      "title": "Teaching English Online",
+      "organization": "FutureLearn",
+      "url": "https://www.futurelearn.com/courses/online-tutoring",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:43+00:00"
+    },
+    {
+      "id": "course-3914cde53fc71940d28b2e15",
+      "category": "courses",
+      "title": "Google Cybersecurity Professional Certificate",
+      "organization": "Coursera",
+      "url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:37+00:00"
+    },
+    {
+      "id": "course-41a680833a923ea6ba4318de",
+      "category": "courses",
+      "title": "Climate Change, Coastal Waters and Health: Risks and Solutions",
+      "organization": "FutureLearn",
+      "url": "https://www.futurelearn.com/courses/climate-change-coastal-waters-and-health-risks-and-solutions",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:38+00:00"
+    },
+    {
+      "id": "course-42fe1fddc4c2e88ca984e88a",
+      "category": "courses",
+      "title": "CS50’s Introduction to Artificial Intelligence with Python",
+      "organization": "Harvard CS50",
+      "url": "https://cs50.harvard.edu/ai/",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:34+00:00"
+    },
+    {
+      "id": "course-48b4c33dd7d0ec946c2eee16",
+      "category": "courses",
+      "title": "CS50’s Web Programming with Python and JavaScript",
+      "organization": "Harvard CS50",
+      "url": "https://cs50.harvard.edu/web/",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-4c7b467a6cc7bd4342f9680f",
+      "category": "courses",
+      "title": "Generative AI Engineering",
+      "organization": "edX",
+      "url": "https://www.edx.org/certificates/professional-certificate/ibm-generative-ai-engineering",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-579d5c39c63cd47ad82acff2",
+      "category": "courses",
+      "title": "Computer Networking - Digital Network Security",
+      "organization": "Alison",
+      "url": "https://alison.com/course/computer-networking-digital-network-security-revised",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:38+00:00"
+    },
+    {
+      "id": "course-580d511e6030c0db1548fcd6",
+      "category": "courses",
+      "title": "Google Data Analytics Professional Certificate",
+      "organization": "Coursera",
+      "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:38+00:00"
+    },
+    {
+      "id": "course-5b244702410eea56f812030c",
+      "category": "courses",
+      "title": "IBM: Python Basics for Data Science",
+      "organization": "edX",
+      "url": "https://www.edx.org/learn/python/ibm-python-basics-for-data-science",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:34+00:00"
+    },
+    {
+      "id": "course-5bb5c0528b882b07d86c2bbc",
+      "category": "courses",
+      "title": "Diploma in Computer Networking",
+      "organization": "Alison",
+      "url": "https://alison.com/course/diploma-in-computer-networking-revised",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:36+00:00"
+    },
+    {
+      "id": "course-5ed0284526a5f93803185b1b",
+      "category": "courses",
+      "title": "Machine Learning Crash Course",
+      "organization": "Google Developers",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:34+00:00"
+    },
+    {
+      "id": "course-629697e008cdbd03e75a18fe",
+      "category": "courses",
+      "title": "Learning Python for Data Science",
+      "organization": "edX",
+      "url": "https://www.edx.org/certificates/professional-certificate/harvardx-learning-python-for-data-science",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:36+00:00"
+    },
+    {
+      "id": "course-69c20d2d8f40a66fcc8a32f1",
+      "category": "courses",
+      "title": "Corporate Finance",
+      "organization": "edX",
+      "url": "https://www.edx.org/certificates/professional-certificate/columbiax-corporate-finance",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Paid",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:34+00:00"
+    },
+    {
+      "id": "course-72a6686b3c3afdcc4fe650f6",
+      "category": "courses",
+      "title": "HarvardX: CS50's Introduction to Artificial Intelligence with Python",
+      "organization": "edX",
+      "url": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-72ebd1a7ea9cf9d21fe3040a",
+      "category": "courses",
+      "title": "Words Matter: How to Communicate with Children so they Thrive",
+      "organization": "FutureLearn",
+      "url": "https://www.futurelearn.com/courses/words-matter-how-to-communicate-with-children-so-they-thrive",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:36+00:00"
+    },
+    {
+      "id": "course-75d205e7f86c42ed71c5d2c5",
+      "category": "courses",
+      "title": "Start Writing Fiction",
+      "organization": "FutureLearn",
+      "url": "https://www.futurelearn.com/courses/start-writing-fiction",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:55+00:00"
+    },
+    {
+      "id": "course-7faeb55456172d4834d9a416",
+      "category": "courses",
+      "title": "IBM Full Stack Software Developer Professional Certificate",
+      "organization": "Coursera",
+      "url": "https://www.coursera.org/professional-certificates/ibm-full-stack-cloud-developer",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:44+00:00"
+    },
+    {
+      "id": "course-8147b828e5d7aae5d3a6a7cf",
+      "category": "courses",
+      "title": "Basics of Computer Networking",
+      "organization": "Alison",
+      "url": "https://alison.com/course/basics-of-computer-networking",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-92ea32cfeb7f14174bfaa3d5",
+      "category": "courses",
+      "title": "Forensic Psychology: Witness Investigation",
+      "organization": "FutureLearn",
+      "url": "https://www.futurelearn.com/courses/forensic-psychology",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:48+00:00"
+    },
+    {
+      "id": "course-94a5842a63d22afee5187008",
+      "category": "courses",
+      "title": "CS50’s Computer Science for Lawyers",
+      "organization": "Harvard CS50",
+      "url": "https://cs50.harvard.edu/law/",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:36+00:00"
+    },
+    {
+      "id": "course-9d21bc1cd0c27930dc3b599d",
+      "category": "courses",
+      "title": "Google AI Professional Certificate",
+      "organization": "Coursera",
+      "url": "https://www.coursera.org/professional-certificates/google-ai",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-a4acc199c44cb8f3a615aa28",
+      "category": "courses",
+      "title": "IBM: AI for Everyone: Master the Basics",
+      "organization": "edX",
+      "url": "https://www.edx.org/learn/artificial-intelligence/ibm-ai-for-everyone-master-the-basics",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-a51e036ec86d50bb17506fc3",
+      "category": "courses",
+      "title": "CS50’s Introduction to Cybersecurity",
+      "organization": "Harvard CS50",
+      "url": "https://cs50.harvard.edu/cybersecurity/",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-afcaef097ca99aa9e4933aa9",
+      "category": "courses",
+      "title": "CompTIA A+ 1000 - Part 1",
+      "organization": "Alison",
+      "url": "https://alison.com/course/comptia-a-1000-part-1",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-ba5446dee210b96c3e1d32de",
+      "category": "courses",
+      "title": "CompTIA A+ 1000 - Part 2",
+      "organization": "Alison",
+      "url": "https://alison.com/course/comptia-a-1000-part-2",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-bf7c70aa7270ef91f5707ed3",
+      "category": "courses",
+      "title": "English and Soft Skills For Tech Professionals",
+      "organization": "edX",
+      "url": "https://www.edx.org/certificates/professional-certificate/uct-english-and-soft-skills-for-tech-professionals",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-cf2780e5b60a6fdf46ac0dd9",
+      "category": "courses",
+      "title": "Diploma in Certified Information Systems Security Professional (CISSP 2019)",
+      "organization": "Alison",
+      "url": "https://alison.com/course/certified-information-systems-security-professional-cissp-2019",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:38+00:00"
+    },
+    {
+      "id": "course-d558743a8ad5516d21194b6f",
+      "category": "courses",
+      "title": "Google Digital Marketing & E-commerce Professional Certificate",
+      "organization": "Coursera",
+      "url": "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:46+00:00"
+    },
+    {
+      "id": "course-d895ceff411fdd9c8a1ca235",
+      "category": "courses",
+      "title": "IBM AI Developer Professional Certificate",
+      "organization": "Coursera",
+      "url": "https://www.coursera.org/professional-certificates/applied-artifical-intelligence-ibm-watson-ai",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:50+00:00"
+    },
+    {
+      "id": "course-dd1c799ae9e4ad392a435d85",
+      "category": "courses",
+      "title": "Google IT Support Professional Certificate",
+      "organization": "Coursera",
+      "url": "https://www.coursera.org/professional-certificates/google-it-support",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:42+00:00"
+    },
+    {
+      "id": "course-ee94e1f744523c5bd4a86051",
+      "category": "courses",
+      "title": "DartmouthX: Fundamentals of Digital Transformation",
+      "organization": "edX",
+      "url": "https://www.edx.org/learn/data-analysis-statistics/dartmouth-college-fundamentals-of-digital-transformation",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "course-f1e424a4f5a9d56f57b47161",
+      "category": "courses",
+      "title": "CS50’s Introduction to Programming with Scratch",
+      "organization": "Harvard CS50",
+      "url": "https://cs50.harvard.edu/scratch/",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Free",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:36+00:00"
+    },
+    {
+      "id": "course-f7d63660ed428f370c81a50d",
+      "category": "courses",
+      "title": "Understanding the GDPR",
+      "organization": "FutureLearn",
+      "url": "https://www.futurelearn.com/courses/general-data-protection-regulation",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:52+00:00"
+    },
+    {
+      "id": "course-f881cae4e300fd2070d14d88",
+      "category": "courses",
+      "title": "IBM Generative AI Engineering Professional Certificate",
+      "organization": "Coursera",
+      "url": "https://www.coursera.org/professional-certificates/ibm-generative-ai-engineering",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:48+00:00"
+    },
+    {
+      "id": "course-fb71e2de8984163cac54cf57",
+      "category": "courses",
+      "title": "The Many Faces of Dementia",
+      "organization": "FutureLearn",
+      "url": "https://www.futurelearn.com/courses/faces-of-dementia",
+      "tags": [
+        "Courses",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Not listed",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:57+00:00"
+    },
+    {
+      "id": "event-125b608f5a482c1c2b110618",
+      "category": "events",
+      "title": "Codeforces Round 1142 (Div. 1)",
+      "organization": "Codeforces",
+      "url": "https://codeforces.com/contest/2302",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-22",
+      "event_start": "2026-12-22T14:35:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-135726a7fd7a6ba23f2c381e",
+      "category": "events",
+      "title": "AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
+      "organization": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc492",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-09",
+      "event_start": "2027-01-09T21:00:00+09:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-14d91f25ad50908c2a5d199c",
+      "category": "events",
+      "title": "New Year CTF 2027",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3549/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-09",
+      "event_start": "2027-01-09T09:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-18f492cdebb4efc6a4198ac6",
+      "category": "events",
+      "title": "BITSCTF 2027",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3533/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-02-05",
+      "event_start": "2027-02-05T06:30:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-1d232547a28568924f94814e",
+      "category": "events",
+      "title": "Rawstrix CTF 2027",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3530/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-26",
+      "event_start": "2027-01-26T04:30:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-2a716649491e4c5fb5c3a297",
+      "category": "events",
+      "title": "AtCoder Weekday Contest 0227 Beta",
+      "organization": "AtCoder",
+      "url": "https://atcoder.jp/contests/awc0227",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-22",
+      "event_start": "2026-12-22T20:00:00+09:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-2afc4d8002c2f77b505db77e",
+      "category": "events",
+      "title": "The 4th Masters Championship-qual-",
+      "organization": "AtCoder",
+      "url": "https://atcoder.jp/contests/masters2027-qual",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-02-28",
+      "event_start": "2027-02-28T13:00:00+09:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-3f64563de5438f5f01abd463",
+      "category": "events",
+      "title": "AtCoder Heuristic Contest 076",
+      "organization": "AtCoder",
+      "url": "https://atcoder.jp/contests/ahc076",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-26",
+      "event_start": "2026-12-26T15:00:00+09:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-4c5875d548911322470ba5c9",
+      "category": "events",
+      "title": "Codeforces Round (Div. 2)",
+      "organization": "Codeforces",
+      "url": "https://codeforces.com/contest/2307",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-07",
+      "event_start": "2027-01-07T14:35:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-4cf3bb550bd706c48ac38df1",
+      "category": "events",
+      "title": "QUESTCON CTF 2027",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3545/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-23",
+      "event_start": "2027-01-23T04:30:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-50927cd3c3adfb029b14af90",
+      "category": "events",
+      "title": "AtCoder Grand Contest 083",
+      "organization": "AtCoder",
+      "url": "https://atcoder.jp/contests/agc083",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-24",
+      "event_start": "2027-01-24T21:00:00+09:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-5bb8577e6e44a7ffe34a92a4",
+      "category": "events",
+      "title": "Hello 2027",
+      "organization": "Codeforces",
+      "url": "https://codeforces.com/contest/2306",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-05",
+      "event_start": "2027-01-05T14:35:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-5efafc103af1b0f1cd140e90",
+      "category": "events",
+      "title": "Codeforces Round 1144 (Div. 2)",
+      "organization": "Codeforces",
+      "url": "https://codeforces.com/contest/2300",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-26",
+      "event_start": "2026-12-26T14:35:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-5f03055e4020fa1ca8a33b85",
+      "category": "events",
+      "title": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
+      "organization": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc490",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-26",
+      "event_start": "2026-12-26T21:00:00+09:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-65b3824742d9a0eab1335566",
+      "category": "events",
+      "title": "Operacion Carbon 2026",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3540/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-25",
+      "event_start": "2026-12-25T08:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-722b8bd7dddaab85db111916",
+      "category": "events",
+      "title": "Entropy CTF",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3544/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-16",
+      "event_start": "2027-01-16T12:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-72c2a43fbfe7b190c7870e9b",
+      "category": "events",
+      "title": "Codeforces Round 1143 (Div. 3)",
+      "organization": "Codeforces",
+      "url": "https://codeforces.com/contest/2305",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-24",
+      "event_start": "2026-12-24T14:35:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-7d71cc5b29b52785b747b7ef",
+      "category": "events",
+      "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3511/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-29",
+      "event_start": "2026-12-29T12:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-7f5c209d5aaccaa61071819b",
+      "category": "events",
+      "title": "Good Bye 2026",
+      "organization": "Codeforces",
+      "url": "https://codeforces.com/contest/2301",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-29",
+      "event_start": "2026-12-29T14:35:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-84da1eaf9a4d441103254267",
+      "category": "events",
+      "title": "AtCoder Grand Contest 081",
+      "organization": "AtCoder",
+      "url": "https://atcoder.jp/contests/agc081",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-27",
+      "event_start": "2026-12-27T21:00:00+09:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-9420bab3ac174932499e174e",
+      "category": "events",
+      "title": "UofTCTF 2027",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3508/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-09",
+      "event_start": "2027-01-09T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-96482c10761f3b790f563a9d",
+      "category": "events",
+      "title": "idktheCTF 2026",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3429/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-26",
+      "event_start": "2026-12-26T01:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-96ea7f70854668aab25967a3",
+      "category": "events",
+      "title": "From Passport to Practice: Global Licensing and International Career Pathways and AI Implications · 9th LNH Symposium",
+      "organization": "Liaquat National Hospital",
+      "url": "https://symposium2027.lnh.edu.pk/workshops/ws-from-passport-to-practice-global-licensing-and-int-eow6",
+      "tags": [
+        "Conferences"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-13",
+      "checked_at": "2026-12-21T17:44:24+00:00"
+    },
+    {
+      "id": "event-9b1ba683bbd00a774f60672a",
+      "category": "events",
+      "title": "IC-WEES 2026",
+      "organization": "NUST",
+      "url": "https://icwees.nust.edu.pk/home/index/Registration.html",
+      "tags": [
+        "Conferences"
+      ],
+      "status": "listed",
+      "deadline": null,
+      "event_date": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "event-9b326c7a146e6d2103b9da3e",
+      "category": "events",
+      "title": "AutoReply CTF 2026",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3547/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-28",
+      "event_start": "2026-12-28T09:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-9b72b4a4d3baf042b213b7bb",
+      "category": "events",
+      "title": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
+      "organization": "AtCoder",
+      "url": "https://atcoder.jp/contests/abc491",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-02",
+      "event_start": "2027-01-02T21:00:00+09:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-a7bd214573c2f79c1f3c443a",
+      "category": "events",
+      "title": "pothloe CTF 2026",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3516/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-28",
+      "event_start": "2026-12-27T20:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-a99a30889ccbc14f3df76e58",
+      "category": "events",
+      "title": "Codeforces Round 1142 (Div. 2)",
+      "organization": "Codeforces",
+      "url": "https://codeforces.com/contest/2303",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-22",
+      "event_start": "2026-12-22T14:35:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-aa15bd1fd633ec21d0de5c19",
+      "category": "events",
+      "title": "JordanSec CTF 2027",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3514/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-15",
+      "event_start": "2027-01-15T12:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-b7c24dd1c25cf0fc82948806",
+      "category": "events",
+      "title": "Cyber Security in the Digital Age",
+      "organization": "PASTIC",
+      "url": "https://www.pastic.gov.pk/TrainingsPortal/training/upcoming-workshop-series-on-cyber-security-in-the-digital-age-at-pastic-national-center-at-islamabad-from-16-january-2027-to-31-january-2027",
+      "tags": [
+        "Workshops"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-15",
+      "event_date": "2027-01-16",
+      "checked_at": "2026-12-21T17:43:36+00:00"
+    },
+    {
+      "id": "event-cf3f5c0c558190b44bfce1f4",
+      "category": "events",
+      "title": "GaianSpace Perihelion CTF 2027",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3492/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-02",
+      "event_start": "2027-01-02T18:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-dc6c8813b070b51625a016f1",
+      "category": "events",
+      "title": "Skill Development Program on \"Artificial Intelligence and Data Science\" - PASTIC Trainings",
+      "organization": "PASTIC",
+      "url": "https://www.pastic.gov.pk/TrainingsPortal/training/skill-development-program-on-artificial-intelligence-and-data-science-at-pastic-national-center-at-islamabad-from-01-february-2027-to-28-february-2027",
+      "tags": [
+        "Workshops"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-30",
+      "event_date": "2027-02-01",
+      "checked_at": "2026-12-21T17:44:10+00:00"
+    },
+    {
+      "id": "event-e025678441a972d15e046cef",
+      "category": "events",
+      "title": "SITED 2027",
+      "organization": "Punjab Tianjin University of Technology",
+      "url": "https://sited.ptut.edu.pk/dates-fees",
+      "tags": [
+        "Conferences"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2026-12-31",
+      "event_date": null,
+      "checked_at": "2026-12-21T17:43:36+00:00"
+    },
+    {
+      "id": "event-e05e9371c95a99c6fc1056ca",
+      "category": "events",
+      "title": "Codeforces Round 1142 (Div. 3)",
+      "organization": "Codeforces",
+      "url": "https://codeforces.com/contest/2304",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-22",
+      "event_start": "2026-12-22T14:35:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-e60801c5a57cd470b169d9a2",
+      "category": "events",
+      "title": "BearcatCTF 2027",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3542/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-06",
+      "event_start": "2027-01-06T17:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-e7dcd4844617ba654b9a9298",
+      "category": "events",
+      "title": "HackDay 2027 - Qualifications",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3538/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-30",
+      "event_start": "2027-01-29T19:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-f2c0d094d430fcad48b1d648",
+      "category": "events",
+      "title": "AtCoder Grand Contest 082",
+      "organization": "AtCoder",
+      "url": "https://atcoder.jp/contests/agc082",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-17",
+      "event_start": "2027-01-17T21:00:00+09:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-f3c659ea730e833bb5b3826b",
+      "category": "events",
+      "title": "Hybrid Webinar on Foundations of AI: Unlocking the Power of Data, Algorithms, and Discovery",
+      "organization": "PASTIC",
+      "url": "https://www.pastic.gov.pk/TrainingsPortal/training/hybrid-webinar-on-foundations-of-ai-unlocking-the-power-of-data-algorithms-and-discovery-at-pastic-national-center-at-islamabad-from-22-january-2027-to-22-january-2027",
+      "tags": [
+        "Webinars"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-22",
+      "event_date": "2027-01-22",
+      "checked_at": "2026-12-21T17:44:04+00:00"
+    },
+    {
+      "id": "event-f83c93299c6dd14c847783dd",
+      "category": "events",
+      "title": "BYPASS CTF 2026–27 Qualifiers",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3548/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-26",
+      "event_start": "2026-12-26T05:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-fe0243fff3e54c3760b64d15",
+      "category": "events",
+      "title": "ALGO ARTIS Programming Contest 2027 January（AtCoder Regular Contest-- 235）",
+      "organization": "AtCoder",
+      "url": "https://atcoder.jp/contests/arc235",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-10",
+      "event_start": "2027-01-10T21:00:00+09:00",
+      "checked_at": "2026-12-21T17:43:33+00:00"
+    },
+    {
+      "id": "event-feb13ab5c7daf5559f01f9e0",
+      "category": "events",
+      "title": "Three Days Training Workshop on Artificial Intelligence and Data Science: Advancing Research Across All Sciences",
+      "organization": "PASTIC",
+      "url": "https://www.pastic.gov.pk/TrainingsPortal/training/three-days-training-workshop-on-artificial-intelligence-and-data-science-advancing-research-across-all-sciences-at-pastic-national-center-at-islamabad-from-27-january-2027-to-29-january-2027",
+      "tags": [
+        "Workshops"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-27",
+      "event_date": "2027-01-27",
+      "checked_at": "2026-12-21T17:44:07+00:00"
+    },
+    {
+      "id": "greenhouse-banyancanopygroup-5316768007",
+      "category": "jobs",
+      "title": "Junior Financial Analyst",
+      "organization": "Banyan Canopy Group",
+      "location": "Karachi, Sindh, Pakistan",
+      "url": "https://job-boards.greenhouse.io/banyancanopygroup/jobs/5316768007",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "listed",
+      "deadline": null,
+      "source_updated": "2026-12-11T14:30:45-05:00",
+      "checked_at": "2026-12-21T17:43:31+00:00",
+      "cities": [
+        "Karachi"
+      ],
+      "fields": [
+        "Finance & Accounting"
+      ]
+    },
+    {
+      "id": "greenhouse-careem-7107610002",
+      "category": "jobs",
+      "title": "Software Engineer I - Backend | NextGen Engineering",
+      "organization": "Careem",
+      "location": "Karachi, Pakistan; Lahore, Pakistan",
+      "url": "https://boards.greenhouse.io/careem/jobs/7107610002?gh_jid=7107610002",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "listed",
+      "deadline": null,
+      "source_updated": "2026-11-11T00:19:36-05:00",
+      "checked_at": "2026-12-21T17:43:31+00:00",
+      "cities": [
+        "Lahore",
+        "Karachi"
+      ],
+      "fields": [
+        "IT & Software"
+      ]
+    },
+    {
+      "id": "greenhouse-gomotive-8961828002",
+      "category": "jobs",
+      "title": "Associate People Business Partner",
+      "organization": "Motive",
+      "location": "Hybrid - Islamabad",
+      "url": "https://job-boards.greenhouse.io/gomotive/jobs/8961828002",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "listed",
+      "deadline": null,
+      "source_updated": "2026-12-11T09:34:47-05:00",
+      "checked_at": "2026-12-21T17:43:31+00:00",
+      "cities": [
+        "Islamabad"
+      ],
+      "fields": [
+        "Business & Management"
+      ]
+    },
+    {
+      "id": "greenhouse-nysonian-4517025009",
+      "category": "jobs",
+      "title": " Marketing Compliance & Content Review Intern",
+      "organization": "Nysonian",
+      "location": "Islamabad Capital Territory, Pakistan",
+      "url": "https://job-boards.greenhouse.io/nysonian/jobs/4517025009",
+      "tags": [
+        "Internships"
+      ],
+      "status": "listed",
+      "deadline": null,
+      "source_updated": "2026-11-21T05:45:13-05:00",
+      "checked_at": "2026-12-21T17:43:31+00:00",
+      "cities": [
+        "Islamabad"
+      ],
+      "fields": [
+        "Marketing & Sales",
+        "Design & Creative",
+        "Legal & Compliance"
+      ]
+    },
+    {
+      "id": "greenhouse-wppmedia-5207912008",
+      "category": "jobs",
+      "title": "Associate, Media Planning, Pakistan",
+      "organization": "WPP Media",
+      "location": "Karachi, Pakistan",
+      "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5207912008",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "listed",
+      "deadline": null,
+      "source_updated": "2026-11-10T12:37:24-05:00",
+      "checked_at": "2026-12-21T17:43:31+00:00",
+      "cities": [
+        "Karachi"
+      ],
+      "fields": [
+        "Marketing & Sales"
+      ]
+    },
+    {
+      "id": "greenhouse-wppmedia-5469556008",
+      "category": "jobs",
+      "title": "Associate Digital Media Planning, Pakistan",
+      "organization": "WPP Media",
+      "location": "Islamabad, Pakistan",
+      "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5469556008",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "listed",
+      "deadline": null,
+      "source_updated": "2026-11-30T00:34:14-05:00",
+      "checked_at": "2026-12-21T17:43:31+00:00",
+      "cities": [
+        "Islamabad"
+      ],
+      "fields": [
+        "Marketing & Sales"
+      ]
+    },
+    {
+      "id": "greenhouse-wppmedia-5469565008",
+      "category": "jobs",
+      "title": "Associate, Media Planning, Pakistan",
+      "organization": "WPP Media",
+      "location": "Islamabad, Pakistan; Karachi, Pakistan",
+      "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5469565008",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "listed",
+      "deadline": null,
+      "source_updated": "2026-11-30T01:00:23-05:00",
+      "checked_at": "2026-12-21T17:43:31+00:00",
+      "cities": [
+        "Karachi",
+        "Islamabad"
+      ],
+      "fields": [
+        "Marketing & Sales"
+      ]
+    },
+    {
+      "id": "jooble--1226852071326845938",
+      "category": "jobs",
+      "organization": "Events Markaz",
+      "title": "Global UN Humanitarian Internship - Remote Options",
+      "location": "Pakistan",
+      "url": "https://pk.jooble.org/jdp/-1226852071326845938",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-16T00:00:00+00:00",
+      "checked_at": "2026-12-20T21:29:23+00:00",
+      "cities": [],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jooble--1617040286476008869",
+      "category": "jobs",
+      "organization": "Bestax Chartered Accountants",
+      "title": "Trainee Accountant",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/-1617040286476008869",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-17T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:32+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jooble--1705603043878925115",
+      "category": "jobs",
+      "organization": "HRSI Careers",
+      "title": "JUNIOR MANAGEMENT POSITIONS - MAINTENANCE & REPAIR",
+      "location": "Faisalabad",
+      "url": "https://pk.jooble.org/jdp/-1705603043878925115",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-11T00:00:00+00:00",
+      "checked_at": "2026-12-20T21:29:25+00:00",
+      "cities": [
+        "Faisalabad"
+      ],
+      "fields": [
+        "Business & Management"
+      ]
+    },
+    {
+      "id": "jooble--2458630402666301310",
+      "category": "jobs",
+      "organization": "PK02 Mondelez Pakistan Limited",
+      "title": "Junior Finance Analyst",
+      "location": "Karachi",
+      "url": "https://pk.jooble.org/jdp/-2458630402666301310",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-08T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "cities": [
+        "Karachi"
+      ],
+      "fields": [
+        "Finance & Accounting"
+      ]
+    },
+    {
+      "id": "jooble--2737804162384990454",
+      "category": "jobs",
+      "organization": "Canonical",
+      "title": "Graduate Software Engineer",
+      "location": "Work from home",
+      "url": "https://pk.jooble.org/jdp/-2737804162384990454",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-19T00:00:00+00:00",
+      "checked_at": "2026-12-21T16:24:22+00:00",
+      "cities": [],
+      "fields": [
+        "IT & Software"
+      ]
+    },
+    {
+      "id": "jooble--3308345277492619107",
+      "category": "jobs",
+      "organization": "Schlumberger",
+      "title": "Early Careers - Operations Internship",
+      "location": "Islamabad",
+      "url": "https://pk.jooble.org/jdp/-3308345277492619107",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-07T00:00:00+00:00",
+      "checked_at": "2026-12-20T21:29:23+00:00",
+      "cities": [
+        "Islamabad"
+      ],
+      "fields": [
+        "Business & Management"
+      ]
+    },
+    {
+      "id": "jooble--3408969642886375496",
+      "category": "jobs",
+      "organization": "Blueclays",
+      "title": "Medical Billing Internship Opportunity - Night Shift - Onsite - Gulshan-E-Ravi, Lahore Jobs in Lahore, Pakistan",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/-3408969642886375496",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-13T17:56:38.642355+00:00",
+      "checked_at": "2026-12-21T17:43:31+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "jooble--4089596295098742875",
+      "category": "jobs",
+      "organization": "The Xpert Solutions",
+      "title": "Search Engine Optimization Internship Jobs in Lahore, Pakistan",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/-4089596295098742875",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-15T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:31+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Marketing & Sales"
+      ]
+    },
+    {
+      "id": "jooble--4159556127029622840",
+      "category": "jobs",
+      "organization": "Game District",
+      "title": "LiveOps Intern",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/-4159556127029622840",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-15T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:32+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jooble--4170394479384611711",
+      "category": "jobs",
+      "organization": "Falconxinnovations",
+      "title": "Blockchain Development Internship",
+      "location": "Islamabad",
+      "url": "https://pk.jooble.org/jdp/-4170394479384611711",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-18T19:14:54.417000+00:00",
+      "checked_at": "2026-12-20T21:29:23+00:00",
+      "cities": [
+        "Islamabad"
+      ],
+      "fields": [
+        "IT & Software"
+      ]
+    },
+    {
+      "id": "jooble--4944873166656108905",
+      "category": "jobs",
+      "organization": "Har Aik Global Associates LLP",
+      "title": "Associate, Consulting",
+      "location": "Islamabad",
+      "url": "https://pk.jooble.org/jdp/-4944873166656108905",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-09T17:11:19.944427+00:00",
+      "checked_at": "2026-12-21T17:43:31+00:00",
+      "cities": [
+        "Islamabad"
+      ],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jooble--5078873672282775063",
+      "category": "jobs",
+      "organization": "Mondelēz International",
+      "title": "Junior Finance Analyst",
+      "location": "Karachi",
+      "url": "https://pk.jooble.org/jdp/-5078873672282775063",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-09T12:54:26.023461+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "cities": [
+        "Karachi"
+      ],
+      "fields": [
+        "Finance & Accounting"
+      ]
+    },
+    {
+      "id": "jooble--5795450624188501912",
+      "category": "jobs",
+      "organization": "Careem",
+      "title": "Software Engineer I | University Events 2026 | NextGen | Careem Engineering",
+      "location": "Pakistan",
+      "url": "https://pk.jooble.org/jdp/-5795450624188501912",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-19T00:00:00+00:00",
+      "checked_at": "2026-12-20T21:29:24+00:00",
+      "cities": [],
+      "fields": [
+        "IT & Software"
+      ]
+    },
+    {
+      "id": "jooble--6281478268925660735",
+      "category": "jobs",
+      "organization": "Youth International",
+      "title": "Remote Research Internship in Global Public Health",
+      "location": "Pakistan",
+      "url": "https://pk.jooble.org/jdp/-6281478268925660735",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-17T00:00:00+00:00",
+      "checked_at": "2026-12-20T21:29:23+00:00",
+      "cities": [],
+      "fields": [
+        "Healthcare",
+        "Education & Research"
+      ]
+    },
+    {
+      "id": "jooble--6840104991304536204",
+      "category": "jobs",
+      "organization": "Z360",
+      "title": "Junior Sales Associate",
+      "location": "Pakistan",
+      "url": "https://pk.jooble.org/jdp/-6840104991304536204",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-17T00:00:00+00:00",
+      "checked_at": "2026-12-20T21:29:25+00:00",
+      "cities": [],
+      "fields": [
+        "Marketing & Sales"
+      ]
+    },
+    {
+      "id": "jooble--710148417586606016",
+      "category": "jobs",
+      "organization": "Nextchem",
+      "title": "Internee (Admin & Accounts) - Fresh Graduate (Paid Internship) Jobs in Lahore, Pakistan",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/-710148417586606016",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-09T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:32+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Finance & Accounting"
+      ]
+    },
+    {
+      "id": "jooble--7367379985508264329",
+      "category": "jobs",
+      "organization": "Arkhitech",
+      "title": "Internship - Marketing and Sales",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/-7367379985508264329",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-21T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:31+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Marketing & Sales"
+      ]
+    },
+    {
+      "id": "jooble--8179465447850048852",
+      "category": "jobs",
+      "organization": "Banyan Canopy Group",
+      "title": "Junior Financial Analyst",
+      "location": "Karachi",
+      "url": "https://pk.jooble.org/jdp/-8179465447850048852",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-09T13:32:51.120000+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "cities": [
+        "Karachi"
+      ],
+      "fields": [
+        "Finance & Accounting"
+      ]
+    },
+    {
+      "id": "jooble--8338893822095854268",
+      "category": "jobs",
+      "organization": "Careem",
+      "title": "Junior Software Engineer - Backend (Java/Spring)",
+      "location": "Pakistan",
+      "url": "https://pk.jooble.org/jdp/-8338893822095854268",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-20T00:00:00+00:00",
+      "checked_at": "2026-12-20T21:29:25+00:00",
+      "cities": [],
+      "fields": [
+        "IT & Software"
+      ]
+    },
+    {
+      "id": "jooble--8440820399009137039",
+      "category": "jobs",
+      "organization": "Motive",
+      "title": "Junior Underwriting Risk Analyst - Fintech",
+      "location": "Pakistan",
+      "url": "https://pk.jooble.org/jdp/-8440820399009137039",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-19T00:00:00+00:00",
+      "checked_at": "2026-12-20T21:29:25+00:00",
+      "cities": [],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jooble-103573149025610528",
+      "category": "jobs",
+      "organization": "Events Markaz",
+      "title": "Event: UNICEF Global Internship Programme",
+      "location": "Pakistan",
+      "url": "https://pk.jooble.org/jdp/103573149025610528",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-16T00:00:00+00:00",
+      "checked_at": "2026-12-20T21:29:23+00:00",
+      "cities": [],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jooble-1803681373864679572",
+      "category": "jobs",
+      "organization": "HRSI Careers",
+      "title": "JUNIOR MANAGEMENT POSITIONS - SHIFT INCHARGE",
+      "location": "Karachi",
+      "url": "https://pk.jooble.org/jdp/1803681373864679572",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-11T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "cities": [
+        "Karachi"
+      ],
+      "fields": [
+        "Business & Management"
+      ]
+    },
+    {
+      "id": "jooble-1847248268578895845",
+      "category": "jobs",
+      "organization": "Act International",
+      "title": "4-Week Summer Internship Program 2026",
+      "location": "Pakistan",
+      "url": "https://pk.jooble.org/jdp/1847248268578895845",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-18T00:00:00+00:00",
+      "checked_at": "2026-12-20T21:29:23+00:00",
+      "cities": [],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jooble-269160509539001735",
+      "category": "jobs",
+      "organization": "Ridge.",
+      "title": "Climate Finance Venture Builder — Graduate / Intern",
+      "location": "Pakistan",
+      "url": "https://pk.jooble.org/jdp/269160509539001735",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-18T19:14:57.963000+00:00",
+      "checked_at": "2026-12-20T21:29:24+00:00",
+      "cities": [],
+      "fields": [
+        "Finance & Accounting"
+      ]
+    },
+    {
+      "id": "jooble-2928585319390005917",
+      "category": "jobs",
+      "organization": "Game District",
+      "title": "Junior 2D Artist",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/2928585319390005917",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-07T00:00:00+00:00",
+      "checked_at": "2026-12-20T21:29:25+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Design & Creative"
+      ]
+    },
+    {
+      "id": "jooble-3243282829772968030",
+      "category": "jobs",
+      "organization": "HRSI Careers",
+      "title": "JUNIOR MANAGEMENT POSITIONS - MAINTENANCE & REPAIR",
+      "location": "Multan",
+      "url": "https://pk.jooble.org/jdp/3243282829772968030",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-11T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "cities": [
+        "Multan"
+      ],
+      "fields": [
+        "Business & Management"
+      ]
+    },
+    {
+      "id": "jooble-330522077446579630",
+      "category": "jobs",
+      "organization": "Game District",
+      "title": "Product Intern",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/330522077446579630",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-14T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:32+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jooble-3383450860834840003",
+      "category": "jobs",
+      "organization": "HRSI Careers",
+      "title": "JUNIOR MANAGEMENT POSITION - RECEIPT",
+      "location": "Karachi",
+      "url": "https://pk.jooble.org/jdp/3383450860834840003",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-11T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "cities": [
+        "Karachi"
+      ],
+      "fields": [
+        "Business & Management"
+      ]
+    },
+    {
+      "id": "jooble-439681582585633597",
+      "category": "jobs",
+      "organization": "Youth International",
+      "title": "Remote Global Public Health Policy Research Intern",
+      "location": "Pakistan",
+      "url": "https://pk.jooble.org/jdp/439681582585633597",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-17T00:00:00+00:00",
+      "checked_at": "2026-12-20T21:29:23+00:00",
+      "cities": [],
+      "fields": [
+        "Healthcare",
+        "Education & Research"
+      ]
+    },
+    {
+      "id": "jooble-5452753018550119542",
+      "category": "jobs",
+      "organization": "Bestax Chartered Accountants",
+      "title": "Junior Accountant - Onsite",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/5452753018550119542",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-13T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jooble-559830378291824208",
+      "category": "jobs",
+      "organization": "Cinegenic Studios",
+      "title": "Business Development Trainee Jobs in Karachi, Pakistan",
+      "location": "Karachi",
+      "url": "https://pk.jooble.org/jdp/559830378291824208",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-10T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:32+00:00",
+      "cities": [
+        "Karachi"
+      ],
+      "fields": [
+        "Business & Management"
+      ]
+    },
+    {
+      "id": "jooble-6132696763308405399",
+      "category": "jobs",
+      "organization": "GuidePoint Security",
+      "title": "Associate IGA Engineer",
+      "location": "Work from home",
+      "url": "https://pk.jooble.org/jdp/6132696763308405399",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-17T00:00:00+00:00",
+      "checked_at": "2026-12-21T03:01:02+00:00",
+      "cities": [],
+      "fields": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "jooble-6408122703015667558",
+      "category": "jobs",
+      "organization": "HBL",
+      "title": "Tech Trainee - AI",
+      "location": "Pakistan",
+      "url": "https://pk.jooble.org/jdp/6408122703015667558",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-17T00:00:00+00:00",
+      "checked_at": "2026-12-20T21:29:24+00:00",
+      "cities": [],
+      "fields": [
+        "IT & Software"
+      ]
+    },
+    {
+      "id": "jooble-7204565432333429099",
+      "category": "jobs",
+      "organization": "Ridge.",
+      "title": "Graduate / Intern",
+      "location": "Pakistan",
+      "url": "https://pk.jooble.org/jdp/7204565432333429099",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-18T19:15:02.720000+00:00",
+      "checked_at": "2026-12-20T21:29:24+00:00",
+      "cities": [],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jooble-9077134971550427478",
+      "category": "jobs",
+      "organization": "Z360",
+      "title": "Entry-Level Remote SaaS Sales Associate - US Hours",
+      "location": "Pakistan",
+      "url": "https://pk.jooble.org/jdp/9077134971550427478",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-17T00:00:00+00:00",
+      "checked_at": "2026-12-20T21:29:25+00:00",
+      "cities": [],
+      "fields": [
+        "Marketing & Sales"
+      ]
+    },
+    {
+      "id": "jooble-910659824959117520",
+      "category": "jobs",
+      "organization": "Digital Auxilius",
+      "title": "Junior Performance Marketer",
+      "location": "Karachi",
+      "url": "https://pk.jooble.org/jdp/910659824959117520",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-14T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "cities": [
+        "Karachi"
+      ],
+      "fields": [
+        "Marketing & Sales"
+      ]
+    },
+    {
+      "id": "scheme-0adcc777196d434d22b5e637",
+      "category": "schemes",
+      "title": "Apni Chhat Apna Ghar Program",
+      "organization": "Punjab Special Monitoring Unit",
+      "region": "Punjab",
+      "url": "https://smu.punjab.gov.pk/apni-chat-apna-ghar-program",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:40+00:00"
+    },
+    {
+      "id": "scheme-2d031c9fbf31d05638ae3773",
+      "category": "schemes",
+      "title": "CM Nigheban Card Program for Destitute and Vulnerable",
+      "organization": "Punjab Special Monitoring Unit",
+      "region": "Punjab",
+      "url": "https://smu.punjab.gov.pk/cm-nigheban-card-program",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:44:07+00:00"
+    },
+    {
+      "id": "scheme-5a91c63aad38dbcd77895b75",
+      "category": "schemes",
+      "title": "CM Fund for Promotion of… Citizen Facilitation Project Objectives …",
+      "organization": "Punjab Special Monitoring Unit",
+      "region": "Punjab",
+      "url": "https://smu.punjab.gov.pk/cm-fund-for-promotion-of-e-mechanization",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T16:49:45+00:00"
+    },
+    {
+      "id": "scheme-68f36090a6f611f8f3f0f45d",
+      "category": "schemes",
+      "title": "CM Punjab Livestock Card Scheme",
+      "organization": "Punjab Special Monitoring Unit",
+      "region": "Punjab",
+      "url": "https://smu.punjab.gov.pk/cm-punjab-livestock-card-scheme",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:44:02+00:00"
+    },
+    {
+      "id": "scheme-6f1717c1e101879013bafbc4",
+      "category": "schemes",
+      "title": "Cm Free Solar Panel Scheme",
+      "organization": "Punjab Special Monitoring Unit",
+      "region": "Punjab",
+      "url": "https://smu.punjab.gov.pk/cm-free-solar-panel-scheme",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:43+00:00"
+    },
+    {
+      "id": "scheme-7b3ce92963e932ab6cf63258",
+      "category": "schemes",
+      "title": "Himmat Card",
+      "organization": "Punjab Special Monitoring Unit",
+      "region": "Punjab",
+      "url": "https://smu.punjab.gov.pk/himmat-card",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:44:05+00:00"
+    },
+    {
+      "id": "scheme-b4aaca1449b40559a0af77d7",
+      "category": "schemes",
+      "title": "Benazir Kafaalat Programme",
+      "organization": "Benazir Income Support Programme",
+      "region": "Federal",
+      "url": "https://www.bisp.gov.pk/Detail/YTgzNjkxM2YtN2ViMC00MjA5LWI0MDMtNzM4ZWJmMGVlNzc5",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:40+00:00"
+    },
+    {
+      "id": "scheme-bc21c0f98f92a7a0751bcd3a",
+      "category": "schemes",
+      "title": "Kissan Card",
+      "organization": "Punjab Special Monitoring Unit",
+      "region": "Punjab",
+      "url": "https://smu.punjab.gov.pk/kissan-card",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:44:15+00:00"
+    },
+    {
+      "id": "scheme-d3c89be335c0ef42110e09cf",
+      "category": "schemes",
+      "title": "CM Green Tractor Scheme",
+      "organization": "Punjab Special Monitoring Unit",
+      "region": "Punjab",
+      "url": "https://smu.punjab.gov.pk/cm-green-tractor-scheme",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:44:13+00:00"
+    },
+    {
+      "id": "scheme-e3d1cb58b30636c0fd6b6bce",
+      "category": "schemes",
+      "title": "Sindh Youth Card",
+      "organization": "Sindh Youth Department",
+      "region": "Sindh",
+      "url": "https://sindhyouthcard.gos.pk/",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:35+00:00"
+    },
+    {
+      "id": "scheme-ed05086bb6bfb172565cb53a",
+      "category": "schemes",
+      "title": "DigiBizz",
+      "organization": "Balochistan Digital Skills",
+      "region": "Balochistan",
+      "url": "https://digibizz.gob.pk/",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:38+00:00"
+    },
+    {
+      "id": "scheme-ed97bb36d75bbe538f98bfc2",
+      "category": "schemes",
+      "title": "ESTABLISHMENT OF MODEL… Citizen Facilitation The initiative aims to improve rural…",
+      "organization": "Punjab Special Monitoring Unit",
+      "region": "Punjab",
+      "url": "https://smu.punjab.gov.pk/global-it-certifications-initiative",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T16:49:41+00:00"
+    },
+    {
+      "id": "scheme-fafba0858ebce3f5bba5196b",
+      "category": "schemes",
+      "title": "Internship Scheme for Agriculture Graduates",
+      "organization": "Punjab Special Monitoring Unit",
+      "region": "Punjab",
+      "url": "https://smu.punjab.gov.pk/internship-scheme-for-agriculture-graduates",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:44:20+00:00"
+    },
+    {
+      "id": "scheme-fd694bb144a11bf25e601d31",
+      "category": "schemes",
+      "title": "CM Punjab Laptop Scheme 2025",
+      "organization": "Punjab Special Monitoring Unit",
+      "region": "Punjab",
+      "url": "https://smu.punjab.gov.pk/cm-punjab-laptop-scheme-2025",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-21T17:43:55+00:00"
+    },
+    {
+      "id": "scholarship-03238f4d7bdb3376d0588ea4",
+      "category": "scholarships",
+      "title": "University of Reading International PhD Studentships",
+      "organization": "University of Reading International PhD Studentships",
+      "url": "https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/international-phd-studentships",
+      "scope": "International",
+      "tags": [
+        "PhD"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-15",
+      "checked_at": "2026-12-21T17:43:39+00:00"
+    },
+    {
+      "id": "scholarship-1e41d5b54951864b22d731aa",
+      "category": "scholarships",
+      "title": "Khyber Pakhtunkhwa Education Foundation",
+      "organization": "Khyber Pakhtunkhwa Education Foundation",
+      "url": "https://ef.kp.gov.pk/scholarship/merit_cum_inaffordability",
+      "scope": "National",
+      "tags": [
+        "BS",
+        "MS"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2026-12-31",
+      "checked_at": "2026-12-21T17:43:52+00:00"
+    },
+    {
+      "id": "scholarship-4c19c6b166604313e476ff51",
+      "category": "scholarships",
+      "title": "Stipendium Hungaricum",
+      "organization": "Stipendium Hungaricum",
+      "url": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
+      "scope": "International",
+      "tags": [
+        "BS",
+        "MS",
+        "PhD"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-15",
+      "checked_at": "2026-12-21T17:43:36+00:00"
+    },
+    {
+      "id": "scholarship-865907652abc79050ffcc970",
+      "category": "scholarships",
+      "title": "PEEF Scholarship — COMSATS University Islamabad (Lahore Campus)",
+      "organization": "COMSATS University Islamabad (Lahore Campus)",
+      "scope": "National",
+      "url": "https://lahore.comsats.edu.pk/new/news/announcement-of-peef-need-based-scholarship-fall-2026-intake",
+      "tags": [
+        "BS",
+        "MS",
+        "PhD"
+      ],
+      "deadline": "2026-12-31",
+      "status": "deadline_confirmed",
+      "checked_at": "2026-12-21T17:43:50+00:00"
+    },
+    {
+      "id": "scholarship-a4cd9413e875a04900bcc73a",
+      "category": "scholarships",
+      "title": "Chinese Government Scholarship",
+      "organization": "Higher Education Commission",
+      "url": "https://www.hec.gov.pk/Site/CGSP/default.aspx",
+      "scope": "International",
+      "tags": [
+        "BS",
+        "MS",
+        "PhD"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-05",
+      "checked_at": "2026-12-21T17:44:06+00:00"
+    },
+    {
+      "id": "tech-02ad8e7066738cfb3523068e",
+      "category": "technology",
+      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-16T14:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-03963270d9a83bc98c71ced2",
+      "category": "technology",
+      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T14:56:40+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-08b4cf1cc61740a8c23ecfc3",
+      "category": "technology",
+      "title": "10 things to try with Siri AI",
+      "organization": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-14T18:16:52+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-09251f44e10f051b1d788432",
+      "category": "technology",
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-10T14:02:57+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-136ecec649a432d2f41b0e34",
+      "category": "technology",
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-11T15:59:41+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-1502e7ab6d6947452fcf6f47",
+      "category": "technology",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T01:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-1b0da5d19c422a2b0fdd1cdf",
+      "category": "technology",
+      "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T19:32:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-1db277e961ee58c48959dd2d",
+      "category": "technology",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "organization": "NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "tags": [
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-07T22:09:17+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-1e8315f87ebad291c6264fd0",
+      "category": "technology",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "organization": "Hugging Face",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-1f799485aff43d4969e24734",
+      "category": "technology",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "organization": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "tags": [
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-16T14:15:02+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-21f8014500f758da61894386",
+      "category": "technology",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "organization": "Hugging Face",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-2284c5388eab7a5b64d2c20b",
+      "category": "technology",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T14:52:36+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-23c29174a55229308de7fbc5",
+      "category": "technology",
+      "title": "Apple Home Collection available starting today",
+      "organization": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+      "tags": [
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-16T13:59:05+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-26040c66e29ca444920fb7a5",
+      "category": "technology",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "organization": "Hugging Face",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-17T19:24:18+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-27d95c708aaa76ff51a863de",
+      "category": "technology",
+      "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T18:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-299cadbfc45fb80ee8fa5cc3",
+      "category": "technology",
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-2be704d62f5529a4af5a96b5",
+      "category": "technology",
+      "title": "The redesigned Apple Health app is now available",
+      "organization": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+      "tags": [
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-14T18:16:05+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-2facd0b0efac07860a7c2273",
+      "category": "technology",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-11T14:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-30bc467cf00aa22895aa281c",
+      "category": "technology",
+      "title": "From better models to faster inference with Etched",
+      "organization": "OpenAI",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-34c9d7b5e73b0d86ce3013ff",
+      "category": "technology",
+      "title": "Easing power grid congestion",
+      "organization": "Google DeepMind",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-11T14:59:34+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-3516ded12c12c1fc01e7d62f",
+      "category": "technology",
+      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T22:43:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-372ed3155ea723c852f18dec",
+      "category": "technology",
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-10T10:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-3856b089fcb2acaaa86d0d2c",
+      "category": "technology",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-20T17:26:34+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-3c8ab643b440952f2cf5b969",
+      "category": "technology",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-20T21:48:42+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-41ca1e71c1d1023b9e2cd0d5",
+      "category": "technology",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "organization": "Hugging Face",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-42bffd18f024d576f088c7aa",
+      "category": "technology",
+      "title": "Generate more AI videos in Google Vids through January 31",
+      "organization": "Google",
+      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-16T17:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-446ffdd3202a17c57ae8693b",
+      "category": "technology",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "organization": "OpenAI",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-44f76aa0187c8dc9c48545ba",
+      "category": "technology",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-14T17:16:25+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-454c1a6080b4d980ec7bd0ea",
+      "category": "technology",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "organization": "Google DeepMind",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-10T13:59:25+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-476897d863c14b83137a3560",
+      "category": "technology",
+      "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T08:08:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-4792c1bb8f4a321ab4a2cad7",
+      "category": "technology",
+      "title": "US Senate passes new chip export controls",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "tags": [
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-20T21:05:06+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-52890464b930b8e67fe19c59",
+      "category": "technology",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "organization": "Hugging Face",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T17:08:49+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-573b9c4505cf02a0f74aee5b",
+      "category": "technology",
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "organization": "Google",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-59a3bc9939b05d6be576fd5b",
+      "category": "technology",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "organization": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-5a897c624745392118bd0194",
+      "category": "technology",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T14:34:10+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-5b5a97fd8aed472f4f9fbe1a",
+      "category": "technology",
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-16T14:01:07+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-5bd559d3620895a8d14f1b8d",
+      "category": "technology",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "organization": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-5be485cc004f1dd5ce01bd4c",
+      "category": "technology",
+      "title": "The underrated pleasures of an internet radio",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-20T18:34:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-5beef147a7815df463331e9f",
+      "category": "technology",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "organization": "NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-17T17:00:35+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-5c61d64f1ff60b5f6e055732",
+      "category": "technology",
+      "title": "Apple Music introduces Selfie Sing",
+      "organization": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+      "tags": [
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-15T14:59:07+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-5deaeedc4f145dbf66cdcd68",
+      "category": "technology",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "organization": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-5efddc4eda891ef0d9d48ba7",
+      "category": "technology",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "organization": "Google DeepMind",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-15T09:55:26+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-5f9ed9728d5f8b83c8c763e4",
+      "category": "technology",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-16T14:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-60f468f820b84ff8a677755c",
+      "category": "technology",
+      "title": "Observing BGP during an RPKI outage",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T16:45:08+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-69748ed582278ac19b50f77d",
+      "category": "technology",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "organization": "Hugging Face",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-6aa30f785d4a7dc835918b75",
+      "category": "technology",
+      "title": "Accurate, robust transcription for real-world audio",
+      "organization": "Google DeepMind",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-10T17:06:40+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-6b2e7b3a5c370fec9ac52ac4",
+      "category": "technology",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "organization": "Google DeepMind",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-15T18:01:30+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-6c5f3460d27134d2316a90b6",
+      "category": "technology",
+      "title": "Apple begins Mac mini final assembly in Houston",
+      "organization": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+      "tags": [
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-15T12:00:05+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-753f06bdc4db4339fd31cbc0",
+      "category": "technology",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "organization": "NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-14T17:00:57+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-7686e777aa8296aa1571d7e9",
+      "category": "technology",
+      "title": "The next generation of game development",
+      "organization": "OpenAI",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T05:44:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-7acc46e2d72e937ea47efa2b",
+      "category": "technology",
+      "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
+      "organization": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+      "tags": [
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-08T14:59:21+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-8523379bf222734e630c54f6",
+      "category": "technology",
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T17:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-87588e29dd0215bb95082882",
+      "category": "technology",
+      "title": "Global post-election report",
+      "organization": "OpenAI",
+      "url": "https://openai.com/index/global-post-election-report",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-88243b2551bd3a7bd598ae39",
+      "category": "technology",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "organization": "OpenAI",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-88f5bfc0a828ea1a25fbd3da",
+      "category": "technology",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "organization": "OpenAI",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-8eba95e999be5aa653af751a",
+      "category": "technology",
+      "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+      "organization": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-14T18:17:32+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-98404f0d39d690f394933073",
+      "category": "technology",
+      "title": "Programmable Flow Protection is now generally available",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-14T14:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-9935b53850acd7226995d226",
+      "category": "technology",
+      "title": "Introducing OpenAI Voyager",
+      "organization": "OpenAI",
+      "url": "https://openai.com/index/voyager",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-995fb32450b59999efcb1b63",
+      "category": "technology",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "organization": "Hugging Face",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-9c626afa46de07342fead8e3",
+      "category": "technology",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "organization": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-15T21:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-a2015f776716a0ec930eaf81",
+      "category": "technology",
+      "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-a83e276b86e03943633c2af1",
+      "category": "technology",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "organization": "Hugging Face",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-15T15:13:08+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-a8de762349b7af4cbc25ac02",
+      "category": "technology",
+      "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T17:37:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-a9e79e8ade0e86345d99eb78",
+      "category": "technology",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "organization": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-aacd68ed9417fa86b04fc4c5",
+      "category": "technology",
+      "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-b0322f4778df8572a9539599",
+      "category": "technology",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "organization": "Hugging Face",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "tags": [
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-15T15:47:52+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-b274f631b75044d1dbb70e34",
+      "category": "technology",
+      "title": "Hugging Face Memo Series",
+      "organization": "Hugging Face",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-16T12:20:44+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-b2e954c4c7f4a62c47aab5c0",
+      "category": "technology",
+      "title": "AWS Interconnect - last mile launches partner discovery service",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-b4eec82a584d2ecfef49faa0",
+      "category": "technology",
+      "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-b7ae0ce2c9fb739e5aa3353f",
+      "category": "technology",
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "tags": [
+        "AI",
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T16:42:11+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-b8d15c129b8995d54fb4d67d",
+      "category": "technology",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "organization": "Hugging Face",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-bc6025967d0f52e622b20798",
+      "category": "technology",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "organization": "Google DeepMind",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-08T14:20:38+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-bea70d313b760d68580b38d4",
+      "category": "technology",
+      "title": "Watch the 2026 MLS Cup live on Apple TV",
+      "organization": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "tags": [
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-17T14:59:13+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-c1161beae27cd07e090fad35",
+      "category": "technology",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "organization": "NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "tags": [
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-07T23:05:46+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-ca276324674d4982b2afdf50",
+      "category": "technology",
+      "title": "Providing schools and parents controls for AI products",
+      "organization": "Google",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-16T16:16:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-cafa28babd98a68fd2cb6f83",
+      "category": "technology",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "organization": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-cc298ae3b50ecb667b30d8be",
+      "category": "technology",
+      "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T17:15:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-d83a856607b58afde171dc27",
+      "category": "technology",
+      "title": "Market beyond your means",
+      "organization": "OpenAI",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-da3280dabbaaa57ce7577530",
+      "category": "technology",
+      "title": "Amazon EC2 G7 instances now available in additional Regions",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T18:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-dc8607cd040230b3eae8da4c",
+      "category": "technology",
+      "title": "Introducing Gemini Helium",
+      "organization": "Google DeepMind",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-08T14:20:38+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-dca4ad788d4726d0df31f126",
+      "category": "technology",
+      "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-18T19:23:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-e1ac2f73eb91cd74210531ce",
+      "category": "technology",
+      "title": "Introducing global rate limiting",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-e31198c1f048eeac30e9683c",
+      "category": "technology",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-20T16:10:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-e5453592470cc1dfb238e90b",
+      "category": "technology",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "organization": "Google",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-e8ac5fbf5a7feea2ac796143",
+      "category": "technology",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-20T17:05:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-eae2e5f8a61966bbe6cb3756",
+      "category": "technology",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "organization": "Google DeepMind",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-15T17:53:30+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-ebba7d7b1d91adf38a1cb81d",
+      "category": "technology",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "organization": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "tags": [
+        "AI",
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-ec20092f3711ddfada3f3af4",
+      "category": "technology",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "organization": "Google DeepMind",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "tags": [
+        "AI",
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-ee706ac258555a120e8475b6",
+      "category": "technology",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "organization": "Hugging Face",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-17T17:52:43+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-f2fa605e58ec3ccf4577111f",
+      "category": "technology",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "organization": "Google DeepMind",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-f63e5d0156b1508041544337",
+      "category": "technology",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "organization": "NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "tags": [
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-08T16:12:03+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-f6ccd34c0e4f46bead9b8319",
+      "category": "technology",
+      "title": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
+      "organization": "Google",
+      "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-16T14:00:00+00:00",
+      "checked_at": "2026-12-21T17:43:33+00:00",
+      "deadline": null
+    },
+    {
+      "id": "university-7c05de62c34ae0e0766a2da9",
+      "category": "admissions",
+      "title": "COMSATS University Islamabad — Admission application deadline",
+      "organization": "COMSATS University Islamabad",
+      "location": "Pakistan",
+      "url": "https://lahore.comsats.edu.pk/new/news/spring-2027-admissions-open-comsats-lahore-campus",
+      "tags": [
+        "BS",
+        "MS",
+        "PhD"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-04",
+      "checked_at": "2026-12-21T17:43:51+00:00",
+      "source_domain": "comsats.edu.pk",
+      "sector": "Government",
+      "cities": [
+        "Lahore"
+      ]
+    },
+    {
+      "id": "university-97999c5dc4b6dba23ef9d2d8",
+      "category": "admissions",
+      "title": "Beaconhouse National University — Admission application deadline",
+      "organization": "Beaconhouse National University",
+      "location": "Pakistan",
+      "url": "https://bnu.edu.pk/admissions-schedule",
+      "tags": [
+        "BS"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2026-12-31",
+      "checked_at": "2026-12-21T17:43:48+00:00",
+      "source_domain": "bnu.edu.pk",
+      "sector": "Private",
+      "cities": []
+    },
+    {
+      "id": "university-9879e345b534fa7b4ae2feb0",
+      "category": "admissions",
+      "title": "University of Health Sciences — Admission application deadline",
+      "organization": "University of Health Sciences",
+      "location": "Pakistan",
+      "url": "https://privatebds.uhs.edu.pk/login",
+      "tags": [
+        "Admissions"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-01",
+      "checked_at": "2026-12-21T17:43:44+00:00",
+      "source_domain": "uhs.edu.pk",
+      "sector": "Government",
+      "cities": []
+    },
+    {
+      "id": "university-af9899a6fb8bf61572dc84f0",
+      "category": "admissions",
+      "title": "Bahauddin Zakariya University — Admission application deadline",
+      "organization": "Bahauddin Zakariya University",
+      "location": "Pakistan",
+      "url": "https://bzu.edu.pk/events.php?newsID=1528",
+      "tags": [
+        "MS",
+        "PhD"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2026-12-28",
+      "checked_at": "2026-12-21T17:44:01+00:00",
+      "source_domain": "bzu.edu.pk",
+      "sector": "Government",
+      "cities": []
+    }
+  ]
+}
