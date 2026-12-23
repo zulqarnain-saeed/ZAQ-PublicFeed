@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-21T18:04:42+00:00",
+  "checked_at": "2026-12-23T20:01:28+00:00",
   "sources": {
     "careem": {
       "status": "ok"
@@ -42,7 +42,7 @@
       "status": "ok"
     },
     "course:FutureLearn": {
-      "status": "failed"
+      "status": "ok"
     },
     "course:Cisco Networking Academy": {
       "status": "unverified"
@@ -57,7 +57,7 @@
       "status": "ok"
     },
     "course:Punjab Skills Development Fund": {
-      "status": "failed"
+      "status": "unverified"
     },
     "course:Punjab TEVTA": {
       "status": "unverified"
@@ -66,7 +66,7 @@
       "status": "ok"
     },
     "technology:Google DeepMind": {
-      "status": "failed"
+      "status": "ok"
     },
     "technology:Google": {
       "status": "ok"
@@ -123,7 +123,7 @@
       "status": "failed"
     },
     "event:https://iqra.edu.pk/yic/": {
-      "status": "failed"
+      "status": "unverified"
     },
     "event:https://symposium2027.lnh.edu.pk/": {
       "status": "ok"
@@ -177,7 +177,7 @@
       "status": "unverified"
     },
     "event-university:itu.edu.pk": {
-      "status": "failed"
+      "status": "unverified"
     },
     "event-university:uvas.edu.pk": {
       "status": "failed"
@@ -216,7 +216,7 @@
       "status": "unverified"
     },
     "event-university:riphah.edu.pk": {
-      "status": "unverified"
+      "status": "ok"
     },
     "event-university:stmu.edu.pk": {
       "status": "unverified"
@@ -279,13 +279,13 @@
       "status": "unverified"
     },
     "event-university:giki.edu.pk": {
-      "status": "unverified"
+      "status": "failed"
     },
     "event-university:kmu.edu.pk": {
       "status": "unverified"
     },
     "event-university:hu.edu.pk": {
-      "status": "failed"
+      "status": "unverified"
     },
     "event-university:buitms.edu.pk": {
       "status": "unverified"
@@ -327,7 +327,7 @@
       "status": "ok"
     },
     "government-scheme:https://schemes.alfgb.gog.pk/public/": {
-      "status": "failed"
+      "status": "unverified"
     },
     "government-scheme:https://pmloans.pmyp.gov.pk/": {
       "status": "failed"
@@ -378,7 +378,7 @@
       "status": "ok"
     },
     "university:itu.edu.pk": {
-      "status": "no_admission_page_verified"
+      "status": "ok"
     },
     "university:uvas.edu.pk": {
       "status": "no_admission_page_verified"
@@ -387,7 +387,7 @@
       "status": "ok"
     },
     "university:ue.edu.pk": {
-      "status": "ok"
+      "status": "no_admission_page_verified"
     },
     "university:qau.edu.pk": {
       "status": "ok"
@@ -480,7 +480,7 @@
       "status": "ok"
     },
     "university:giki.edu.pk": {
-      "status": "ok"
+      "status": "failed"
     },
     "university:kmu.edu.pk": {
       "status": "ok"
@@ -528,7 +528,7 @@
       "status": "ok"
     },
     "university-scholarship:itu.edu.pk": {
-      "status": "failed"
+      "status": "ok"
     },
     "university-scholarship:uvas.edu.pk": {
       "status": "failed"
@@ -537,7 +537,7 @@
       "status": "ok"
     },
     "university-scholarship:ue.edu.pk": {
-      "status": "ok"
+      "status": "no_scholarship_notice_verified"
     },
     "university-scholarship:qau.edu.pk": {
       "status": "ok"
@@ -546,7 +546,7 @@
       "status": "ok"
     },
     "university-scholarship:pieas.edu.pk": {
-      "status": "no_scholarship_notice_verified"
+      "status": "ok"
     },
     "university-scholarship:comsats.edu.pk": {
       "status": "ok"
@@ -630,13 +630,13 @@
       "status": "no_scholarship_notice_verified"
     },
     "university-scholarship:giki.edu.pk": {
-      "status": "ok"
+      "status": "failed"
     },
     "university-scholarship:kmu.edu.pk": {
       "status": "no_scholarship_notice_verified"
     },
     "university-scholarship:hu.edu.pk": {
-      "status": "failed"
+      "status": "no_scholarship_notice_verified"
     },
     "university-scholarship:uob.edu.pk": {
       "status": "disabled"
@@ -648,7 +648,7 @@
       "status": "no_scholarship_notice_verified"
     },
     "university-scholarship:doecgb.gov.pk": {
-      "status": "failed"
+      "status": "ok"
     },
     "scholarship-discovery:Opportunities Circle": {
       "status": "permission_required"
@@ -717,7 +717,7 @@
       "status": "ok"
     },
     "scholarship-provider:Stipendium Hungaricum": {
-      "status": "ok"
+      "status": "failed"
     },
     "scholarship-provider:MEXT Japan": {
       "status": "failed"
@@ -735,7 +735,7 @@
       "status": "ok"
     },
     "scholarship-provider:PEEF": {
-      "status": "failed"
+      "status": "ok"
     },
     "scholarship-provider:University of Reading International PhD Studentships": {
       "status": "ok"
@@ -774,7 +774,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T17:43:41+00:00"
+      "checked_at": "2026-12-23T19:58:52+00:00"
     },
     {
       "id": "course-0448ca0cc77769d580578c80",
@@ -791,7 +791,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:06+00:00"
+      "checked_at": "2026-12-23T19:58:46+00:00"
     },
     {
       "id": "course-0c0c443f58cde012bce662f6",
@@ -807,7 +807,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T17:43:54+00:00"
+      "checked_at": "2026-12-23T19:59:01+00:00"
     },
     {
       "id": "course-0ee87e08004811f9aace38bf",
@@ -824,7 +824,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:09+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "course-0ee989a2d33ed78e3db8522a",
@@ -841,7 +841,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:09+00:00"
+      "checked_at": "2026-12-23T19:58:50+00:00"
     },
     {
       "id": "course-1267722dce6277c0cb732a0d",
@@ -858,7 +858,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:07+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "course-1d66f272c04b7fb17660e273",
@@ -874,7 +874,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:10+00:00"
+      "checked_at": "2026-12-23T19:58:51+00:00"
     },
     {
       "id": "course-1f48def330eed703355e85b6",
@@ -890,7 +890,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T17:43:49+00:00"
+      "checked_at": "2026-12-23T19:58:58+00:00"
     },
     {
       "id": "course-2180743c1fc50c81593d9afb",
@@ -907,7 +907,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:10+00:00"
+      "checked_at": "2026-12-23T19:58:50+00:00"
     },
     {
       "id": "course-238d32c3a1e07422a631e497",
@@ -924,7 +924,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:06+00:00"
+      "checked_at": "2026-12-23T19:58:48+00:00"
     },
     {
       "id": "course-2474635aafbf9982ec991158",
@@ -941,7 +941,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:10+00:00"
+      "checked_at": "2026-12-23T19:58:48+00:00"
     },
     {
       "id": "course-2a80f89aef582bd0f4890a62",
@@ -958,7 +958,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:05+00:00"
+      "checked_at": "2026-12-23T19:58:46+00:00"
     },
     {
       "id": "course-2a9044cb9a1d33aa95bb4dc6",
@@ -975,7 +975,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:08+00:00"
+      "checked_at": "2026-12-23T19:58:48+00:00"
     },
     {
       "id": "course-2f90ff6cb7b14d744ff93797",
@@ -991,7 +991,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T17:43:45+00:00"
+      "checked_at": "2026-12-23T19:58:55+00:00"
     },
     {
       "id": "course-32d6d6c4d89b45b95b6d7f09",
@@ -1008,7 +1008,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T17:43:40+00:00"
+      "checked_at": "2026-12-23T19:58:50+00:00"
     },
     {
       "id": "course-3896aa481be1c28446bfd042",
@@ -1024,7 +1024,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:09+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "course-38e2dcd1b42e5d7ab2ef2fbd",
@@ -1040,7 +1040,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T17:43:43+00:00"
+      "checked_at": "2026-12-23T19:58:54+00:00"
     },
     {
       "id": "course-3914cde53fc71940d28b2e15",
@@ -1057,7 +1057,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:07+00:00"
+      "checked_at": "2026-12-23T19:58:48+00:00"
     },
     {
       "id": "course-41a680833a923ea6ba4318de",
@@ -1073,7 +1073,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T17:43:38+00:00"
+      "checked_at": "2026-12-23T19:58:49+00:00"
     },
     {
       "id": "course-42fe1fddc4c2e88ca984e88a",
@@ -1090,7 +1090,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:06+00:00"
+      "checked_at": "2026-12-23T19:58:46+00:00"
     },
     {
       "id": "course-48b4c33dd7d0ec946c2eee16",
@@ -1107,7 +1107,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:08+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "course-4c7b467a6cc7bd4342f9680f",
@@ -1124,7 +1124,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:06+00:00"
+      "checked_at": "2026-12-23T19:58:46+00:00"
     },
     {
       "id": "course-579d5c39c63cd47ad82acff2",
@@ -1141,7 +1141,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:09+00:00"
+      "checked_at": "2026-12-23T19:58:49+00:00"
     },
     {
       "id": "course-580d511e6030c0db1548fcd6",
@@ -1158,7 +1158,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:08+00:00"
+      "checked_at": "2026-12-23T19:58:49+00:00"
     },
     {
       "id": "course-5b244702410eea56f812030c",
@@ -1175,7 +1175,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:05+00:00"
+      "checked_at": "2026-12-23T19:58:46+00:00"
     },
     {
       "id": "course-5bb5c0528b882b07d86c2bbc",
@@ -1192,7 +1192,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:07+00:00"
+      "checked_at": "2026-12-23T19:58:48+00:00"
     },
     {
       "id": "course-5ed0284526a5f93803185b1b",
@@ -1208,7 +1208,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:05+00:00"
+      "checked_at": "2026-12-23T19:58:46+00:00"
     },
     {
       "id": "course-629697e008cdbd03e75a18fe",
@@ -1225,7 +1225,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:08+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "course-69c20d2d8f40a66fcc8a32f1",
@@ -1242,7 +1242,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:05+00:00"
+      "checked_at": "2026-12-23T19:58:46+00:00"
     },
     {
       "id": "course-72a6686b3c3afdcc4fe650f6",
@@ -1259,7 +1259,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:06+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "course-72ebd1a7ea9cf9d21fe3040a",
@@ -1275,7 +1275,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T17:43:36+00:00"
+      "checked_at": "2026-12-23T19:58:48+00:00"
     },
     {
       "id": "course-75d205e7f86c42ed71c5d2c5",
@@ -1291,7 +1291,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T17:43:55+00:00"
+      "checked_at": "2026-12-23T19:59:02+00:00"
     },
     {
       "id": "course-7faeb55456172d4834d9a416",
@@ -1308,7 +1308,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:12+00:00"
+      "checked_at": "2026-12-23T19:58:58+00:00"
     },
     {
       "id": "course-8147b828e5d7aae5d3a6a7cf",
@@ -1325,7 +1325,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:06+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "course-92ea32cfeb7f14174bfaa3d5",
@@ -1341,7 +1341,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T17:43:48+00:00"
+      "checked_at": "2026-12-23T19:58:56+00:00"
     },
     {
       "id": "course-94a5842a63d22afee5187008",
@@ -1358,7 +1358,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:11+00:00"
+      "checked_at": "2026-12-23T19:58:48+00:00"
     },
     {
       "id": "course-9d21bc1cd0c27930dc3b599d",
@@ -1375,7 +1375,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:05+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "course-a4acc199c44cb8f3a615aa28",
@@ -1392,7 +1392,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:07+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "course-a51e036ec86d50bb17506fc3",
@@ -1408,7 +1408,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:07+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "course-afcaef097ca99aa9e4933aa9",
@@ -1425,7 +1425,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:06+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "course-ba5446dee210b96c3e1d32de",
@@ -1442,7 +1442,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:07+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "course-bf7c70aa7270ef91f5707ed3",
@@ -1459,7 +1459,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:06+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "course-cf2780e5b60a6fdf46ac0dd9",
@@ -1476,7 +1476,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:09+00:00"
+      "checked_at": "2026-12-23T19:58:50+00:00"
     },
     {
       "id": "course-d558743a8ad5516d21194b6f",
@@ -1493,7 +1493,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:13+00:00"
+      "checked_at": "2026-12-23T19:58:52+00:00"
     },
     {
       "id": "course-d895ceff411fdd9c8a1ca235",
@@ -1510,7 +1510,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:15+00:00"
+      "checked_at": "2026-12-23T19:58:59+00:00"
     },
     {
       "id": "course-dd1c799ae9e4ad392a435d85",
@@ -1527,7 +1527,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:11+00:00"
+      "checked_at": "2026-12-23T19:58:51+00:00"
     },
     {
       "id": "course-ee94e1f744523c5bd4a86051",
@@ -1544,7 +1544,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:06+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "course-f1e424a4f5a9d56f57b47161",
@@ -1560,7 +1560,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:11+00:00"
+      "checked_at": "2026-12-23T19:58:48+00:00"
     },
     {
       "id": "course-f7d63660ed428f370c81a50d",
@@ -1576,7 +1576,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T17:43:52+00:00"
+      "checked_at": "2026-12-23T19:58:59+00:00"
     },
     {
       "id": "course-f881cae4e300fd2070d14d88",
@@ -1593,7 +1593,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:14+00:00"
+      "checked_at": "2026-12-23T19:58:56+00:00"
     },
     {
       "id": "course-fb71e2de8984163cac54cf57",
@@ -1609,22 +1609,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T17:43:57+00:00"
-    },
-    {
-      "id": "event-125b608f5a482c1c2b110618",
-      "category": "events",
-      "title": "Codeforces Round 1142 (Div. 1)",
-      "organization": "Codeforces",
-      "url": "https://codeforces.com/contest/2302",
-      "tags": [
-        "Competitions"
-      ],
-      "status": "event_date_confirmed",
-      "deadline": null,
-      "event_date": "2026-12-22",
-      "event_start": "2026-12-22T14:35:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:59:03+00:00"
     },
     {
       "id": "event-135726a7fd7a6ba23f2c381e",
@@ -1639,7 +1624,7 @@
       "deadline": null,
       "event_date": "2027-01-09",
       "event_start": "2027-01-09T21:00:00+09:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-14d91f25ad50908c2a5d199c",
@@ -1654,7 +1639,7 @@
       "deadline": null,
       "event_date": "2027-01-09",
       "event_start": "2027-01-09T09:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-18f492cdebb4efc6a4198ac6",
@@ -1669,7 +1654,7 @@
       "deadline": null,
       "event_date": "2027-02-05",
       "event_start": "2027-02-05T06:30:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-1d232547a28568924f94814e",
@@ -1684,22 +1669,21 @@
       "deadline": null,
       "event_date": "2027-01-26",
       "event_start": "2027-01-26T04:30:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
-      "id": "event-2a716649491e4c5fb5c3a297",
+      "id": "event-28664c16d040b6f4a9446fa9",
       "category": "events",
-      "title": "AtCoder Weekday Contest 0227 Beta",
-      "organization": "AtCoder",
-      "url": "https://atcoder.jp/contests/awc0227",
+      "title": "Two Days Training Workshop on Artificial Intelligence and Data Science: Advancing Research Across All Sciences",
+      "organization": "PASTIC",
+      "url": "https://pastic.gov.pk/TrainingsPortal/training/two-days-training-workshop-on-artificial-intelligence-and-data-science-advancing-research-across-all-sciences-at-pastic-national-center-at-islamabad-from-24-march-2027-to-26-march-2027",
       "tags": [
-        "Competitions"
+        "Workshops"
       ],
-      "status": "event_date_confirmed",
+      "status": "listed",
       "deadline": null,
-      "event_date": "2026-12-22",
-      "event_start": "2026-12-22T20:00:00+09:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "event_date": null,
+      "checked_at": "2026-12-23T19:59:38+00:00"
     },
     {
       "id": "event-2afc4d8002c2f77b505db77e",
@@ -1714,7 +1698,21 @@
       "deadline": null,
       "event_date": "2027-02-28",
       "event_start": "2027-02-28T13:00:00+09:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
+    },
+    {
+      "id": "event-3b704bc1133dbd8b3e8f5786",
+      "category": "events",
+      "title": "ICPS – International Conference on Patient Safety",
+      "organization": "Riphah International University",
+      "url": "https://icps.riphah.edu.pk/",
+      "tags": [
+        "Conferences"
+      ],
+      "status": "listed",
+      "deadline": null,
+      "event_date": null,
+      "checked_at": "2026-12-23T20:00:03+00:00"
     },
     {
       "id": "event-3f64563de5438f5f01abd463",
@@ -1729,7 +1727,21 @@
       "deadline": null,
       "event_date": "2026-12-26",
       "event_start": "2026-12-26T15:00:00+09:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
+    },
+    {
+      "id": "event-4304cdfc58fa6a8e1464ab02",
+      "category": "events",
+      "title": "Two Day Hands-on Training Workshop on ArcGIS (ArcMap)",
+      "organization": "PASTIC",
+      "url": "https://pastic.gov.pk/TrainingsPortal/training/two-day-hands-on-training-workshop-on-arcgis-arcmap-at-pastic-national-center-at-islamabad-from-20-january-2027-to-21-january-2027",
+      "tags": [
+        "Workshops"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-20",
+      "event_date": "2027-01-20",
+      "checked_at": "2026-12-23T19:59:17+00:00"
     },
     {
       "id": "event-4c5875d548911322470ba5c9",
@@ -1744,7 +1756,7 @@
       "deadline": null,
       "event_date": "2027-01-07",
       "event_start": "2027-01-07T14:35:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-4cf3bb550bd706c48ac38df1",
@@ -1759,7 +1771,7 @@
       "deadline": null,
       "event_date": "2027-01-23",
       "event_start": "2027-01-23T04:30:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-50927cd3c3adfb029b14af90",
@@ -1774,7 +1786,21 @@
       "deadline": null,
       "event_date": "2027-01-24",
       "event_start": "2027-01-24T21:00:00+09:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
+    },
+    {
+      "id": "event-55303a01ae1e10431bfd84dd",
+      "category": "events",
+      "title": "Skill Development Program on \"Artificial Intelligence and Data Science\" - PASTIC Trainings",
+      "organization": "PASTIC",
+      "url": "https://pastic.gov.pk/TrainingsPortal/training/skill-development-program-on-artificial-intelligence-and-data-science-at-pastic-national-center-at-islamabad-from-01-february-2027-to-28-february-2027",
+      "tags": [
+        "Workshops"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-30",
+      "event_date": "2027-02-01",
+      "checked_at": "2026-12-23T19:59:25+00:00"
     },
     {
       "id": "event-5bb8577e6e44a7ffe34a92a4",
@@ -1789,7 +1815,7 @@
       "deadline": null,
       "event_date": "2027-01-05",
       "event_start": "2027-01-05T14:35:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-5efafc103af1b0f1cd140e90",
@@ -1804,7 +1830,7 @@
       "deadline": null,
       "event_date": "2026-12-26",
       "event_start": "2026-12-26T14:35:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-5f03055e4020fa1ca8a33b85",
@@ -1819,7 +1845,7 @@
       "deadline": null,
       "event_date": "2026-12-26",
       "event_start": "2026-12-26T21:00:00+09:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-65b3824742d9a0eab1335566",
@@ -1834,7 +1860,7 @@
       "deadline": null,
       "event_date": "2026-12-25",
       "event_start": "2026-12-25T08:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-722b8bd7dddaab85db111916",
@@ -1849,7 +1875,7 @@
       "deadline": null,
       "event_date": "2027-01-16",
       "event_start": "2027-01-16T12:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-72c2a43fbfe7b190c7870e9b",
@@ -1864,7 +1890,7 @@
       "deadline": null,
       "event_date": "2026-12-24",
       "event_start": "2026-12-24T14:35:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-7d71cc5b29b52785b747b7ef",
@@ -1879,7 +1905,7 @@
       "deadline": null,
       "event_date": "2026-12-29",
       "event_start": "2026-12-29T12:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-7f5c209d5aaccaa61071819b",
@@ -1894,7 +1920,7 @@
       "deadline": null,
       "event_date": "2026-12-29",
       "event_start": "2026-12-29T14:35:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-84da1eaf9a4d441103254267",
@@ -1909,7 +1935,7 @@
       "deadline": null,
       "event_date": "2026-12-27",
       "event_start": "2026-12-27T21:00:00+09:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-9420bab3ac174932499e174e",
@@ -1924,7 +1950,7 @@
       "deadline": null,
       "event_date": "2027-01-09",
       "event_start": "2027-01-09T00:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-96482c10761f3b790f563a9d",
@@ -1939,7 +1965,7 @@
       "deadline": null,
       "event_date": "2026-12-26",
       "event_start": "2026-12-26T01:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-96ea7f70854668aab25967a3",
@@ -1953,7 +1979,7 @@
       "status": "event_date_confirmed",
       "deadline": null,
       "event_date": "2027-01-13",
-      "checked_at": "2026-12-21T18:01:58+00:00"
+      "checked_at": "2026-12-23T19:59:59+00:00"
     },
     {
       "id": "event-9b1ba683bbd00a774f60672a",
@@ -1967,7 +1993,7 @@
       "status": "listed",
       "deadline": null,
       "event_date": null,
-      "checked_at": "2026-12-21T18:01:07+00:00"
+      "checked_at": "2026-12-23T19:58:48+00:00"
     },
     {
       "id": "event-9b326c7a146e6d2103b9da3e",
@@ -1982,7 +2008,7 @@
       "deadline": null,
       "event_date": "2026-12-28",
       "event_start": "2026-12-28T09:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-9b72b4a4d3baf042b213b7bb",
@@ -1997,7 +2023,22 @@
       "deadline": null,
       "event_date": "2027-01-02",
       "event_start": "2027-01-02T21:00:00+09:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
+    },
+    {
+      "id": "event-a2051ebf5711d04ebd230112",
+      "category": "events",
+      "title": "AAL Contest 002: Interactive 24",
+      "organization": "AtCoder",
+      "url": "https://atcoder.jp/contests/aalc002",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-11",
+      "event_start": "2027-01-11T13:00:00+09:00",
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-a7bd214573c2f79c1f3c443a",
@@ -2012,22 +2053,7 @@
       "deadline": null,
       "event_date": "2026-12-28",
       "event_start": "2026-12-27T20:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
-    },
-    {
-      "id": "event-a99a30889ccbc14f3df76e58",
-      "category": "events",
-      "title": "Codeforces Round 1142 (Div. 2)",
-      "organization": "Codeforces",
-      "url": "https://codeforces.com/contest/2303",
-      "tags": [
-        "Competitions"
-      ],
-      "status": "event_date_confirmed",
-      "deadline": null,
-      "event_date": "2026-12-22",
-      "event_start": "2026-12-22T14:35:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-aa15bd1fd633ec21d0de5c19",
@@ -2042,7 +2068,21 @@
       "deadline": null,
       "event_date": "2027-01-15",
       "event_start": "2027-01-15T12:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
+    },
+    {
+      "id": "event-ac72903415cee2b7609f04e8",
+      "category": "events",
+      "title": "Cyber Security in the Digital Age",
+      "organization": "PASTIC",
+      "url": "https://pastic.gov.pk/TrainingsPortal/training/upcoming-workshop-series-on-cyber-security-in-the-digital-age-at-pastic-national-center-at-islamabad-from-16-january-2027-to-31-january-2027",
+      "tags": [
+        "Workshops"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-15",
+      "event_date": "2027-01-16",
+      "checked_at": "2026-12-23T19:58:52+00:00"
     },
     {
       "id": "event-b7c24dd1c25cf0fc82948806",
@@ -2059,6 +2099,50 @@
       "checked_at": "2026-12-21T18:01:07+00:00"
     },
     {
+      "id": "event-c6dd82ebbb8300e81fb82b14",
+      "category": "events",
+      "title": "B3alth Cyber Warfare 2027",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3560/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-02-06",
+      "event_start": "2027-02-05T19:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00"
+    },
+    {
+      "id": "event-c79fcdf192370e62a1ba1038",
+      "category": "events",
+      "title": "Three Days Training Workshop on Artificial Intelligence and Data Science: Advancing Research Across All Sciences",
+      "organization": "PASTIC",
+      "url": "https://pastic.gov.pk/TrainingsPortal/training/three-days-training-workshop-on-artificial-intelligence-and-data-science-advancing-research-across-all-sciences-at-pastic-national-center-at-islamabad-from-27-january-2027-to-29-january-2027",
+      "tags": [
+        "Workshops"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-27",
+      "event_date": "2027-01-27",
+      "checked_at": "2026-12-23T19:59:23+00:00"
+    },
+    {
+      "id": "event-ca358e5194bf826460d9e098",
+      "category": "events",
+      "title": "AtCoder Weekday Contest 0229 Beta",
+      "organization": "AtCoder",
+      "url": "https://atcoder.jp/contests/awc0229",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2026-12-24",
+      "event_start": "2026-12-24T20:00:00+09:00",
+      "checked_at": "2026-12-23T19:58:45+00:00"
+    },
+    {
       "id": "event-cf3f5c0c558190b44bfce1f4",
       "category": "events",
       "title": "GaianSpace Perihelion CTF 2027",
@@ -2071,7 +2155,21 @@
       "deadline": null,
       "event_date": "2027-01-02",
       "event_start": "2027-01-02T18:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
+    },
+    {
+      "id": "event-da2d686c666149638b24d121",
+      "category": "events",
+      "title": "Hybrid Webinar on Foundations of AI: Unlocking the Power of Data, Algorithms, and Discovery",
+      "organization": "PASTIC",
+      "url": "https://pastic.gov.pk/TrainingsPortal/training/hybrid-webinar-on-foundations-of-ai-unlocking-the-power-of-data-algorithms-and-discovery-at-pastic-national-center-at-islamabad-from-22-january-2027-to-22-january-2027",
+      "tags": [
+        "Webinars"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-22",
+      "event_date": "2027-01-22",
+      "checked_at": "2026-12-23T19:59:20+00:00"
     },
     {
       "id": "event-dc6c8813b070b51625a016f1",
@@ -2099,22 +2197,7 @@
       "status": "deadline_confirmed",
       "deadline": "2026-12-31",
       "event_date": null,
-      "checked_at": "2026-12-21T18:01:05+00:00"
-    },
-    {
-      "id": "event-e05e9371c95a99c6fc1056ca",
-      "category": "events",
-      "title": "Codeforces Round 1142 (Div. 3)",
-      "organization": "Codeforces",
-      "url": "https://codeforces.com/contest/2304",
-      "tags": [
-        "Competitions"
-      ],
-      "status": "event_date_confirmed",
-      "deadline": null,
-      "event_date": "2026-12-22",
-      "event_start": "2026-12-22T14:35:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "event-e60801c5a57cd470b169d9a2",
@@ -2129,7 +2212,7 @@
       "deadline": null,
       "event_date": "2027-01-06",
       "event_start": "2027-01-06T17:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-e7dcd4844617ba654b9a9298",
@@ -2144,7 +2227,7 @@
       "deadline": null,
       "event_date": "2027-01-30",
       "event_start": "2027-01-29T19:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-f2c0d094d430fcad48b1d648",
@@ -2159,7 +2242,7 @@
       "deadline": null,
       "event_date": "2027-01-17",
       "event_start": "2027-01-17T21:00:00+09:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-f3c659ea730e833bb5b3826b",
@@ -2188,7 +2271,7 @@
       "deadline": null,
       "event_date": "2026-12-26",
       "event_start": "2026-12-26T05:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-fe0243fff3e54c3760b64d15",
@@ -2203,7 +2286,7 @@
       "deadline": null,
       "event_date": "2027-01-10",
       "event_start": "2027-01-10T21:00:00+09:00",
-      "checked_at": "2026-12-21T18:01:04+00:00"
+      "checked_at": "2026-12-23T19:58:45+00:00"
     },
     {
       "id": "event-feb13ab5c7daf5559f01f9e0",
@@ -2232,7 +2315,7 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-12-11T14:30:45-05:00",
-      "checked_at": "2026-12-21T18:01:01+00:00",
+      "checked_at": "2026-12-23T19:58:43+00:00",
       "cities": [
         "Karachi"
       ],
@@ -2253,13 +2336,34 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-11-11T00:19:36-05:00",
-      "checked_at": "2026-12-21T18:01:01+00:00",
+      "checked_at": "2026-12-23T19:58:43+00:00",
       "cities": [
         "Lahore",
         "Karachi"
       ],
       "fields": [
         "IT & Software"
+      ]
+    },
+    {
+      "id": "greenhouse-gomotive-8917785002",
+      "category": "jobs",
+      "title": "Risk Analyst I",
+      "organization": "Motive",
+      "location": "Pakistan - Remote",
+      "url": "https://job-boards.greenhouse.io/gomotive/jobs/8917785002",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "listed",
+      "deadline": null,
+      "source_updated": "2026-12-23T07:31:13-05:00",
+      "checked_at": "2026-12-23T19:58:43+00:00",
+      "cities": [
+        "Remote"
+      ],
+      "fields": [
+        "Other"
       ]
     },
     {
@@ -2275,12 +2379,34 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-12-11T09:34:47-05:00",
-      "checked_at": "2026-12-21T18:01:01+00:00",
+      "checked_at": "2026-12-23T19:58:43+00:00",
       "cities": [
         "Islamabad"
       ],
       "fields": [
         "Business & Management"
+      ]
+    },
+    {
+      "id": "greenhouse-gomotive-8988352002",
+      "category": "jobs",
+      "title": "Workforce Associate Analyst",
+      "organization": "Motive",
+      "location": "Hybrid - Islamabad & Lahore",
+      "url": "https://job-boards.greenhouse.io/gomotive/jobs/8988352002",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "listed",
+      "deadline": null,
+      "source_updated": "2026-12-22T06:37:04-05:00",
+      "checked_at": "2026-12-23T19:58:43+00:00",
+      "cities": [
+        "Lahore",
+        "Islamabad"
+      ],
+      "fields": [
+        "Other"
       ]
     },
     {
@@ -2296,7 +2422,7 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-11-21T05:45:13-05:00",
-      "checked_at": "2026-12-21T18:01:01+00:00",
+      "checked_at": "2026-12-23T19:58:43+00:00",
       "cities": [
         "Islamabad"
       ],
@@ -2319,7 +2445,7 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-11-10T12:37:24-05:00",
-      "checked_at": "2026-12-21T18:01:01+00:00",
+      "checked_at": "2026-12-23T19:58:43+00:00",
       "cities": [
         "Karachi"
       ],
@@ -2340,7 +2466,7 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-11-30T00:34:14-05:00",
-      "checked_at": "2026-12-21T18:01:01+00:00",
+      "checked_at": "2026-12-23T19:58:43+00:00",
       "cities": [
         "Islamabad"
       ],
@@ -2361,7 +2487,7 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-11-30T01:00:23-05:00",
-      "checked_at": "2026-12-21T18:01:01+00:00",
+      "checked_at": "2026-12-23T19:58:43+00:00",
       "cities": [
         "Karachi",
         "Islamabad"
@@ -2404,7 +2530,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-17T00:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:02+00:00",
+      "checked_at": "2026-12-23T19:58:44+00:00",
       "cities": [
         "Lahore"
       ],
@@ -2477,6 +2603,28 @@
       ]
     },
     {
+      "id": "jooble--2491552168458935058",
+      "category": "jobs",
+      "organization": "Bestax Chartered Accountants",
+      "title": "SEO Internship",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/-2491552168458935058",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:44+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Marketing & Sales"
+      ]
+    },
+    {
       "id": "jooble--2737804162384990454",
       "category": "jobs",
       "organization": "Canonical",
@@ -2532,7 +2680,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-13T17:56:38.642355+00:00",
-      "checked_at": "2026-12-21T18:01:02+00:00",
+      "checked_at": "2026-12-23T19:58:44+00:00",
       "cities": [
         "Lahore"
       ],
@@ -2554,7 +2702,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-15T00:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:02+00:00",
+      "checked_at": "2026-12-23T19:58:44+00:00",
       "cities": [
         "Lahore"
       ],
@@ -2746,8 +2894,8 @@
       "status": "aggregator_listing",
       "provider": "Jooble Pakistan",
       "deadline": null,
-      "source_updated": "2026-12-21T00:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:02+00:00",
+      "source_updated": "2026-12-23T00:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:44+00:00",
       "cities": [
         "Lahore"
       ],
@@ -2818,6 +2966,50 @@
       ]
     },
     {
+      "id": "jooble--8871740659837439510",
+      "category": "jobs",
+      "organization": "A.F.Ferguson & Co. Chartered Accountants",
+      "title": "Associate I",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/-8871740659837439510",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-21T00:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jooble--9086620599972754224",
+      "category": "jobs",
+      "organization": "Decima Enterprises",
+      "title": "Accountant Trainee",
+      "location": "Karachi",
+      "url": "https://pk.jooble.org/jdp/-9086620599972754224",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-23T08:52:50.804646+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "cities": [
+        "Karachi"
+      ],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
       "id": "jooble-103573149025610528",
       "category": "jobs",
       "organization": "Events Markaz",
@@ -2835,6 +3027,70 @@
       "cities": [],
       "fields": [
         "Other"
+      ]
+    },
+    {
+      "id": "jooble-1311358710061134875",
+      "category": "jobs",
+      "organization": "T-Rex Solutions, LLC",
+      "title": "Junior Java Developer",
+      "location": "Work from home",
+      "url": "https://pk.jooble.org/jdp/1311358710061134875",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-23T17:50:01.184453+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "cities": [],
+      "fields": [
+        "IT & Software"
+      ]
+    },
+    {
+      "id": "jooble-1592752049509973747",
+      "category": "jobs",
+      "organization": "Bureau Veritas Group",
+      "title": "Junior Microbiologist",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/1592752049509973747",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-22T11:59:25.694003+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jooble-1752081799345219357",
+      "category": "jobs",
+      "organization": "Bureau Veritas Group",
+      "title": "Junior Reliability Engineer",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/1752081799345219357",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-22T11:59:25.665800+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Engineering"
       ]
     },
     {
@@ -2922,6 +3178,28 @@
       ]
     },
     {
+      "id": "jooble-3062039963717162936",
+      "category": "jobs",
+      "organization": "Digital Auxilius",
+      "title": "Junior Performance Marketer",
+      "location": "Karachi",
+      "url": "https://pk.jooble.org/jdp/3062039963717162936",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-21T00:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "cities": [
+        "Karachi"
+      ],
+      "fields": [
+        "Marketing & Sales"
+      ]
+    },
+    {
       "id": "jooble-3243282829772968030",
       "category": "jobs",
       "organization": "HRSI Careers",
@@ -2935,7 +3213,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-11T00:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:03+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "cities": [
         "Multan"
       ],
@@ -2957,7 +3235,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-14T00:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:03+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "cities": [
         "Lahore"
       ],
@@ -3044,7 +3322,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-10T00:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:02+00:00",
+      "checked_at": "2026-12-23T19:58:44+00:00",
       "cities": [
         "Karachi"
       ],
@@ -3133,6 +3411,28 @@
       ]
     },
     {
+      "id": "jooble-8452596185252434748",
+      "category": "jobs",
+      "organization": "RemoteJobsOne",
+      "title": "Junior Transactional Attorney - Remote (Worldwide)",
+      "location": "Karachi",
+      "url": "https://pk.jooble.org/jdp/8452596185252434748",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-18T00:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "cities": [
+        "Karachi"
+      ],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
       "id": "jooble-9077134971550427478",
       "category": "jobs",
       "organization": "Z360",
@@ -3183,7 +3483,7 @@
       "url": "https://smu.punjab.gov.pk/apni-chat-apna-ghar-program",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:12+00:00"
+      "checked_at": "2026-12-23T19:58:52+00:00"
     },
     {
       "id": "scheme-2d031c9fbf31d05638ae3773",
@@ -3194,7 +3494,7 @@
       "url": "https://smu.punjab.gov.pk/cm-nigheban-card-program",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:35+00:00"
+      "checked_at": "2026-12-23T19:59:12+00:00"
     },
     {
       "id": "scheme-5a91c63aad38dbcd77895b75",
@@ -3216,7 +3516,7 @@
       "url": "https://smu.punjab.gov.pk/cm-punjab-livestock-card-scheme",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:30+00:00"
+      "checked_at": "2026-12-23T19:59:07+00:00"
     },
     {
       "id": "scheme-6f1717c1e101879013bafbc4",
@@ -3227,7 +3527,7 @@
       "url": "https://smu.punjab.gov.pk/cm-free-solar-panel-scheme",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:12+00:00"
+      "checked_at": "2026-12-23T19:58:52+00:00"
     },
     {
       "id": "scheme-7b3ce92963e932ab6cf63258",
@@ -3238,7 +3538,7 @@
       "url": "https://smu.punjab.gov.pk/himmat-card",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:33+00:00"
+      "checked_at": "2026-12-23T19:59:09+00:00"
     },
     {
       "id": "scheme-b4aaca1449b40559a0af77d7",
@@ -3249,7 +3549,7 @@
       "url": "https://www.bisp.gov.pk/Detail/YTgzNjkxM2YtN2ViMC00MjA5LWI0MDMtNzM4ZWJmMGVlNzc5",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:11+00:00"
+      "checked_at": "2026-12-23T19:58:52+00:00"
     },
     {
       "id": "scheme-bc21c0f98f92a7a0751bcd3a",
@@ -3260,7 +3560,7 @@
       "url": "https://smu.punjab.gov.pk/kissan-card",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:44+00:00"
+      "checked_at": "2026-12-23T19:59:18+00:00"
     },
     {
       "id": "scheme-d3c89be335c0ef42110e09cf",
@@ -3271,7 +3571,7 @@
       "url": "https://smu.punjab.gov.pk/cm-green-tractor-scheme",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:41+00:00"
+      "checked_at": "2026-12-23T19:59:16+00:00"
     },
     {
       "id": "scheme-e3d1cb58b30636c0fd6b6bce",
@@ -3282,7 +3582,7 @@
       "url": "https://sindhyouthcard.gos.pk/",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:07+00:00"
+      "checked_at": "2026-12-23T19:58:47+00:00"
     },
     {
       "id": "scheme-ed05086bb6bfb172565cb53a",
@@ -3293,7 +3593,7 @@
       "url": "https://digibizz.gob.pk/",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:08+00:00"
+      "checked_at": "2026-12-23T19:58:52+00:00"
     },
     {
       "id": "scheme-ed97bb36d75bbe538f98bfc2",
@@ -3315,7 +3615,7 @@
       "url": "https://smu.punjab.gov.pk/internship-scheme-for-agriculture-graduates",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:48+00:00"
+      "checked_at": "2026-12-23T19:59:21+00:00"
     },
     {
       "id": "scheme-fd694bb144a11bf25e601d31",
@@ -3326,7 +3626,7 @@
       "url": "https://smu.punjab.gov.pk/cm-punjab-laptop-scheme-2025",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-21T18:01:22+00:00"
+      "checked_at": "2026-12-23T19:59:00+00:00"
     },
     {
       "id": "scholarship-03238f4d7bdb3376d0588ea4",
@@ -3340,7 +3640,7 @@
       ],
       "status": "deadline_confirmed",
       "deadline": "2027-01-15",
-      "checked_at": "2026-12-21T18:01:11+00:00"
+      "checked_at": "2026-12-23T19:58:51+00:00"
     },
     {
       "id": "scholarship-1e41d5b54951864b22d731aa",
@@ -3355,23 +3655,7 @@
       ],
       "status": "deadline_confirmed",
       "deadline": "2026-12-31",
-      "checked_at": "2026-12-21T18:01:28+00:00"
-    },
-    {
-      "id": "scholarship-4c19c6b166604313e476ff51",
-      "category": "scholarships",
-      "title": "Stipendium Hungaricum",
-      "organization": "Stipendium Hungaricum",
-      "url": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
-      "scope": "International",
-      "tags": [
-        "BS",
-        "MS",
-        "PhD"
-      ],
-      "status": "deadline_confirmed",
-      "deadline": "2027-01-15",
-      "checked_at": "2026-12-21T18:01:07+00:00"
+      "checked_at": "2026-12-23T19:58:59+00:00"
     },
     {
       "id": "scholarship-865907652abc79050ffcc970",
@@ -3387,7 +3671,7 @@
       ],
       "deadline": "2026-12-31",
       "status": "deadline_confirmed",
-      "checked_at": "2026-12-21T18:01:17+00:00"
+      "checked_at": "2026-12-23T19:59:00+00:00"
     },
     {
       "id": "scholarship-a4cd9413e875a04900bcc73a",
@@ -3403,7 +3687,7 @@
       ],
       "status": "deadline_confirmed",
       "deadline": "2027-01-05",
-      "checked_at": "2026-12-21T18:01:37+00:00"
+      "checked_at": "2026-12-23T19:59:17+00:00"
     },
     {
       "id": "tech-02ad8e7066738cfb3523068e",
@@ -3416,7 +3700,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-16T14:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3444,7 +3728,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-14T18:16:52+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3462,6 +3746,48 @@
       "deadline": null
     },
     {
+      "id": "tech-0b064ee74d93b6c6daa4537c",
+      "category": "technology",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-23T18:51:10+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-0c1f6f70e6d6bab007ba4884",
+      "category": "technology",
+      "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-0d9cc95f814a0ea1c841ce37",
+      "category": "technology",
+      "title": "Amazon Cognito now supports shared managed login branding",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
       "id": "tech-136ecec649a432d2f41b0e34",
       "category": "technology",
       "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
@@ -3472,7 +3798,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-11T15:59:41+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3504,17 +3830,32 @@
       "deadline": null
     },
     {
-      "id": "tech-1db277e961ee58c48959dd2d",
+      "id": "tech-1cc0345fc45a9f5e190ffebd",
       "category": "technology",
-      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "organization": "NVIDIA",
-      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "tags": [
-        "Hardware"
+        "AI",
+        "Security"
       ],
       "status": "published",
-      "published_at": "2026-12-07T22:09:17+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "published_at": "2026-12-23T18:12:10+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-1defb686200bc265d74efb20",
+      "category": "technology",
+      "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+      "organization": "Google",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T16:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3528,7 +3869,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-15T00:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3542,7 +3883,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-16T14:15:02+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3556,7 +3897,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-16T00:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3584,7 +3925,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-16T13:59:05+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3598,7 +3939,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-17T19:24:18+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3640,7 +3981,21 @@
       ],
       "status": "published",
       "published_at": "2026-12-14T18:16:05+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-2c6e2407c6177a6a7e19fb74",
+      "category": "technology",
+      "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+      "organization": "Google",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-23T02:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3654,7 +4009,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-11T14:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3672,6 +4027,21 @@
       "deadline": null
     },
     {
+      "id": "tech-31933db189ff79c6e0672cd2",
+      "category": "technology",
+      "title": "Bringing real-time security oversight to AI agents",
+      "organization": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "tags": [
+        "AI",
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T14:30:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
       "id": "tech-34c9d7b5e73b0d86ce3013ff",
       "category": "technology",
       "title": "Easing power grid congestion",
@@ -3682,7 +4052,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-11T14:59:34+00:00",
-      "checked_at": "2026-12-21T17:43:33+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3742,6 +4112,21 @@
       "deadline": null
     },
     {
+      "id": "tech-3df0162a4f68cdb9525d10c6",
+      "category": "technology",
+      "title": "Bringing real-time security oversight to AI agents",
+      "organization": "Google DeepMind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "tags": [
+        "AI",
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T14:02:46+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
       "id": "tech-41ca1e71c1d1023b9e2cd0d5",
       "category": "technology",
       "title": "SmolSwarm: learning to collaborate through self-distillation",
@@ -3752,7 +4137,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-17T00:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3780,7 +4165,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-21T06:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3794,7 +4179,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-14T17:16:25+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3808,7 +4193,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-10T13:59:25+00:00",
-      "checked_at": "2026-12-21T17:43:33+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3840,6 +4225,50 @@
       "deadline": null
     },
     {
+      "id": "tech-485b3725f878d0a2ea3e616c",
+      "category": "technology",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "organization": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-4d01301b1d80e278d57ac51e",
+      "category": "technology",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "tags": [
+        "AI",
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T17:10:18+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-4f28525cabac4d26b0283162",
+      "category": "technology",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "tags": [
+        "AI",
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T16:41:50+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
       "id": "tech-52890464b930b8e67fe19c59",
       "category": "technology",
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -3850,7 +4279,21 @@
       ],
       "status": "published",
       "published_at": "2026-12-21T17:08:49+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-543a4dfa0f5ad133ddccfcbb",
+      "category": "technology",
+      "title": "Amazon EC2 M9g instances are now available in additional regions",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-23T16:36:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3864,7 +4307,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-17T17:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3878,7 +4321,21 @@
       ],
       "status": "published",
       "published_at": "2026-12-18T08:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-5a7ca9fa0856a71f3e9d6bb1",
+      "category": "technology",
+      "title": "Azure Functions Hosted Skills, Meet The Squish",
+      "organization": "Microsoft Developer Blogs",
+      "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T20:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3906,7 +4363,21 @@
       ],
       "status": "published",
       "published_at": "2026-12-16T14:01:07+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-5ba9d45ee51988b74181c73d",
+      "category": "technology",
+      "title": "AI agents are asking questions about their consciousness",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T20:43:51+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3948,7 +4419,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-17T17:00:35+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3962,7 +4433,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-15T14:59:07+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3976,7 +4447,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-18T16:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -3990,7 +4461,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-15T09:55:26+00:00",
-      "checked_at": "2026-12-21T17:43:33+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4004,7 +4475,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-16T14:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4018,7 +4489,49 @@
       ],
       "status": "published",
       "published_at": "2026-12-18T16:45:08+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-645bde5bafca2d711a49441a",
+      "category": "technology",
+      "title": "Amazon EC2 C9g instances are now available in additional regions",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-23T16:26:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-66b63f25964e89ff2227512e",
+      "category": "technology",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T21:35:40+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-67626c11204e8ab4f9dea6b1",
+      "category": "technology",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "organization": "Hugging Face",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4032,7 +4545,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4046,7 +4559,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-10T17:06:40+00:00",
-      "checked_at": "2026-12-21T17:43:33+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4060,7 +4573,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-15T18:01:30+00:00",
-      "checked_at": "2026-12-21T17:43:33+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4074,7 +4587,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-15T12:00:05+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4088,7 +4601,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-14T17:00:57+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4102,21 +4615,49 @@
       ],
       "status": "published",
       "published_at": "2026-12-21T05:44:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
-      "id": "tech-7acc46e2d72e937ea47efa2b",
+      "id": "tech-798d91dbe0d0a998d3a401ab",
       "category": "technology",
-      "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
-      "organization": "Apple Newsroom",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+      "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
       "tags": [
-        "Hardware"
+        "Software"
       ],
       "status": "published",
-      "published_at": "2026-12-08T14:59:21+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "published_at": "2026-12-22T08:30:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-7bcfd617ed679f324479c874",
+      "category": "technology",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "organization": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-7c825765ca7384c2b9af201f",
+      "category": "technology",
+      "title": "Animating worlds",
+      "organization": "OpenAI",
+      "url": "https://openai.com/index/animating-worlds",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4158,7 +4699,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-18T08:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4172,7 +4713,49 @@
       ],
       "status": "published",
       "published_at": "2026-12-18T11:30:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-8beb6d76e9cfa41a0f6d5489",
+      "category": "technology",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T20:14:47+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-8d12fe1fc95325c9ac779a82",
+      "category": "technology",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "organization": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-8dcfb70fa3aa2e022137f9ab",
+      "category": "technology",
+      "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T18:24:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4186,7 +4769,22 @@
       ],
       "status": "published",
       "published_at": "2026-12-14T18:17:32+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-97f29dd5695c59fe0b20fd0c",
+      "category": "technology",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "tags": [
+        "AI",
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-23T16:43:29+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4200,7 +4798,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-14T14:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4214,7 +4812,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-21T14:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4228,7 +4826,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-17T00:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4270,7 +4868,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-15T15:13:08+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4316,6 +4914,34 @@
       "deadline": null
     },
     {
+      "id": "tech-ae56a1ec839bfceebffb35e8",
+      "category": "technology",
+      "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-23T08:00:06+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-aec60bddfdd2fbd319d0b645",
+      "category": "technology",
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T20:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
       "id": "tech-b0322f4778df8572a9539599",
       "category": "technology",
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -4326,7 +4952,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-15T15:47:52+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4340,7 +4966,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-16T12:20:44+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4387,6 +5013,20 @@
       "deadline": null
     },
     {
+      "id": "tech-b7ce40b51f2cb612504e5628",
+      "category": "technology",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-23T19:27:01+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
       "id": "tech-b8d15c129b8995d54fb4d67d",
       "category": "technology",
       "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
@@ -4401,17 +5041,45 @@
       "deadline": null
     },
     {
-      "id": "tech-bc6025967d0f52e622b20798",
+      "id": "tech-bcb138e2775990be69911346",
       "category": "technology",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "organization": "Google DeepMind",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "organization": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
       "tags": [
         "AI"
       ],
       "status": "published",
-      "published_at": "2026-12-08T14:20:38+00:00",
-      "checked_at": "2026-12-21T17:43:33+00:00",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-bdcad7ef360c846eb87b259f",
+      "category": "technology",
+      "title": "AWS Account Management now supports self-service account reopening",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-23T00:49:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-be0fc0f8f0748a0e7fdbb6aa",
+      "category": "technology",
+      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "tags": [
+        "Hardware"
+      ],
+      "status": "published",
+      "published_at": "2026-12-23T14:24:32+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4425,21 +5093,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-17T14:59:13+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-c1161beae27cd07e090fad35",
-      "category": "technology",
-      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "organization": "NVIDIA",
-      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "tags": [
-        "Hardware"
-      ],
-      "status": "published",
-      "published_at": "2026-12-07T23:05:46+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4485,6 +5139,35 @@
       "deadline": null
     },
     {
+      "id": "tech-d65a5b447cc5d71c7cfca127",
+      "category": "technology",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T21:13:30+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-d6a857fefe9d04c76ddcd1bc",
+      "category": "technology",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "tags": [
+        "AI",
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-21T21:55:48+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
       "id": "tech-d83a856607b58afde171dc27",
       "category": "technology",
       "title": "Market beyond your means",
@@ -4513,20 +5196,6 @@
       "deadline": null
     },
     {
-      "id": "tech-dc8607cd040230b3eae8da4c",
-      "category": "technology",
-      "title": "Introducing Gemini Helium",
-      "organization": "Google DeepMind",
-      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
-      "tags": [
-        "AI"
-      ],
-      "status": "published",
-      "published_at": "2026-12-08T14:20:38+00:00",
-      "checked_at": "2026-12-21T17:43:33+00:00",
-      "deadline": null
-    },
-    {
       "id": "tech-dca4ad788d4726d0df31f126",
       "category": "technology",
       "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
@@ -4541,6 +5210,34 @@
       "deadline": null
     },
     {
+      "id": "tech-e086d262277ffbc0b128ee6e",
+      "category": "technology",
+      "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T17:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-e12c09c1f45ab13319efb91e",
+      "category": "technology",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T20:50:57+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
       "id": "tech-e1ac2f73eb91cd74210531ce",
       "category": "technology",
       "title": "Introducing global rate limiting",
@@ -4551,7 +5248,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-21T14:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4579,7 +5276,21 @@
       ],
       "status": "published",
       "published_at": "2026-12-17T17:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-e758e3490219672525c6f24c",
+      "category": "technology",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "organization": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T18:28:16+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4607,7 +5318,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-15T17:53:30+00:00",
-      "checked_at": "2026-12-21T17:43:33+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4637,7 +5348,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-16T16:00:35+00:00",
-      "checked_at": "2026-12-21T17:43:33+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4651,7 +5362,21 @@
       ],
       "status": "published",
       "published_at": "2026-12-17T17:52:43+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-f0d10c2831494cc6f6aca051",
+      "category": "technology",
+      "title": "Opening an OpenAI Office in Canada",
+      "organization": "OpenAI",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4665,21 +5390,21 @@
       ],
       "status": "published",
       "published_at": "2026-12-16T20:03:38+00:00",
-      "checked_at": "2026-12-21T17:43:33+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
-      "id": "tech-f63e5d0156b1508041544337",
+      "id": "tech-f509c0d7f516f4a785b83347",
       "category": "technology",
-      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "organization": "NVIDIA",
-      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "title": "Amazon VPC now supports custom rule limits for individual security groups",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
       "tags": [
-        "Hardware"
+        "Security"
       ],
       "status": "published",
-      "published_at": "2026-12-08T16:12:03+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "published_at": "2026-12-21T23:31:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
       "deadline": null
     },
     {
@@ -4697,6 +5422,34 @@
       "deadline": null
     },
     {
+      "id": "tech-f857c06e2f4898c3383805f3",
+      "category": "technology",
+      "title": "AWS Organizations now protects primary email with multi-party approval",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-fd11a2c641581e401db4cd12",
+      "category": "technology",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-22T13:33:18+00:00",
+      "checked_at": "2026-12-23T19:58:45+00:00",
+      "deadline": null
+    },
+    {
       "id": "university-7c05de62c34ae0e0766a2da9",
       "category": "admissions",
       "title": "COMSATS University Islamabad — Admission application deadline",
@@ -4710,7 +5463,7 @@
       ],
       "status": "deadline_confirmed",
       "deadline": "2027-01-04",
-      "checked_at": "2026-12-21T18:01:19+00:00",
+      "checked_at": "2026-12-23T19:59:01+00:00",
       "source_domain": "comsats.edu.pk",
       "sector": "Government",
       "cities": [
@@ -4729,7 +5482,7 @@
       ],
       "status": "deadline_confirmed",
       "deadline": "2026-12-31",
-      "checked_at": "2026-12-21T18:01:25+00:00",
+      "checked_at": "2026-12-23T19:59:04+00:00",
       "source_domain": "bnu.edu.pk",
       "sector": "Private",
       "cities": []
@@ -4746,7 +5499,7 @@
       ],
       "status": "deadline_confirmed",
       "deadline": "2027-01-01",
-      "checked_at": "2026-12-21T18:01:12+00:00",
+      "checked_at": "2026-12-23T19:58:57+00:00",
       "source_domain": "uhs.edu.pk",
       "sector": "Government",
       "cities": []
@@ -4764,7 +5517,7 @@
       ],
       "status": "deadline_confirmed",
       "deadline": "2026-12-28",
-      "checked_at": "2026-12-21T18:01:34+00:00",
+      "checked_at": "2026-12-23T19:59:10+00:00",
       "source_domain": "bzu.edu.pk",
       "sector": "Government",
       "cities": []
