@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T21:16:23+00:00",
+  "checked_at": "2026-12-31T20:59:20+00:00",
   "sources": {
     "careem": {
       "status": "ok"
@@ -42,7 +42,7 @@
       "status": "ok"
     },
     "course:FutureLearn": {
-      "status": "ok"
+      "status": "failed"
     },
     "course:Cisco Networking Academy": {
       "status": "unverified"
@@ -186,7 +186,7 @@
       "status": "unverified"
     },
     "event-university:ue.edu.pk": {
-      "status": "unverified"
+      "status": "failed"
     },
     "event-university:qau.edu.pk": {
       "status": "unverified"
@@ -198,7 +198,7 @@
       "status": "unverified"
     },
     "event-university:comsats.edu.pk": {
-      "status": "failed"
+      "status": "unverified"
     },
     "event-university:nu.edu.pk": {
       "status": "unverified"
@@ -288,7 +288,7 @@
       "status": "unverified"
     },
     "event-university:buitms.edu.pk": {
-      "status": "unverified"
+      "status": "failed"
     },
     "event-competition:Codeforces": {
       "status": "ok"
@@ -387,7 +387,7 @@
       "status": "ok"
     },
     "university:ue.edu.pk": {
-      "status": "ok"
+      "status": "failed"
     },
     "university:qau.edu.pk": {
       "status": "ok"
@@ -492,7 +492,7 @@
       "status": "disabled"
     },
     "university:buitms.edu.pk": {
-      "status": "ok"
+      "status": "failed"
     },
     "university-scholarship:lums.edu.pk": {
       "status": "ok"
@@ -537,7 +537,7 @@
       "status": "no_scholarship_notice_verified"
     },
     "university-scholarship:ue.edu.pk": {
-      "status": "ok"
+      "status": "failed"
     },
     "university-scholarship:qau.edu.pk": {
       "status": "ok"
@@ -642,7 +642,7 @@
       "status": "disabled"
     },
     "university-scholarship:buitms.edu.pk": {
-      "status": "ok"
+      "status": "failed"
     },
     "university-scholarship:fjwu.edu.pk": {
       "status": "no_scholarship_notice_verified"
@@ -791,7 +791,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:23+00:00"
+      "checked_at": "2026-12-31T20:56:17+00:00"
     },
     {
       "id": "course-0c0c443f58cde012bce662f6",
@@ -824,7 +824,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:25+00:00"
+      "checked_at": "2026-12-31T20:56:18+00:00"
     },
     {
       "id": "course-0ee989a2d33ed78e3db8522a",
@@ -841,7 +841,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:27+00:00"
+      "checked_at": "2026-12-31T20:56:20+00:00"
     },
     {
       "id": "course-1267722dce6277c0cb732a0d",
@@ -858,7 +858,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:24+00:00"
+      "checked_at": "2026-12-31T20:56:18+00:00"
     },
     {
       "id": "course-1d66f272c04b7fb17660e273",
@@ -874,7 +874,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:28+00:00"
+      "checked_at": "2026-12-31T20:56:21+00:00"
     },
     {
       "id": "course-1f48def330eed703355e85b6",
@@ -907,7 +907,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:27+00:00"
+      "checked_at": "2026-12-31T20:56:20+00:00"
     },
     {
       "id": "course-238d32c3a1e07422a631e497",
@@ -924,7 +924,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:25+00:00"
+      "checked_at": "2026-12-31T20:56:19+00:00"
     },
     {
       "id": "course-2474635aafbf9982ec991158",
@@ -941,7 +941,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:26+00:00"
+      "checked_at": "2026-12-31T20:56:20+00:00"
     },
     {
       "id": "course-2a80f89aef582bd0f4890a62",
@@ -958,7 +958,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:22+00:00"
+      "checked_at": "2026-12-31T20:56:15+00:00"
     },
     {
       "id": "course-2a9044cb9a1d33aa95bb4dc6",
@@ -975,7 +975,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:25+00:00"
+      "checked_at": "2026-12-31T20:56:19+00:00"
     },
     {
       "id": "course-2f90ff6cb7b14d744ff93797",
@@ -1024,7 +1024,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:25+00:00"
+      "checked_at": "2026-12-31T20:56:19+00:00"
     },
     {
       "id": "course-38e2dcd1b42e5d7ab2ef2fbd",
@@ -1057,7 +1057,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:24+00:00"
+      "checked_at": "2026-12-31T20:56:18+00:00"
     },
     {
       "id": "course-41a680833a923ea6ba4318de",
@@ -1090,7 +1090,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:23+00:00"
+      "checked_at": "2026-12-31T20:56:16+00:00"
     },
     {
       "id": "course-48b4c33dd7d0ec946c2eee16",
@@ -1107,7 +1107,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:25+00:00"
+      "checked_at": "2026-12-31T20:56:18+00:00"
     },
     {
       "id": "course-4c7b467a6cc7bd4342f9680f",
@@ -1124,7 +1124,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:23+00:00"
+      "checked_at": "2026-12-31T20:56:16+00:00"
     },
     {
       "id": "course-579d5c39c63cd47ad82acff2",
@@ -1141,7 +1141,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:26+00:00"
+      "checked_at": "2026-12-31T20:56:19+00:00"
     },
     {
       "id": "course-580d511e6030c0db1548fcd6",
@@ -1158,7 +1158,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:26+00:00"
+      "checked_at": "2026-12-31T20:56:18+00:00"
     },
     {
       "id": "course-5b244702410eea56f812030c",
@@ -1175,7 +1175,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:23+00:00"
+      "checked_at": "2026-12-31T20:56:16+00:00"
     },
     {
       "id": "course-5bb5c0528b882b07d86c2bbc",
@@ -1192,7 +1192,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:25+00:00"
+      "checked_at": "2026-12-31T20:56:18+00:00"
     },
     {
       "id": "course-5ed0284526a5f93803185b1b",
@@ -1208,7 +1208,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:22+00:00"
+      "checked_at": "2026-12-31T20:56:16+00:00"
     },
     {
       "id": "course-629697e008cdbd03e75a18fe",
@@ -1225,7 +1225,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:25+00:00"
+      "checked_at": "2026-12-31T20:56:18+00:00"
     },
     {
       "id": "course-69c20d2d8f40a66fcc8a32f1",
@@ -1242,7 +1242,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:23+00:00"
+      "checked_at": "2026-12-31T20:56:16+00:00"
     },
     {
       "id": "course-72a6686b3c3afdcc4fe650f6",
@@ -1259,7 +1259,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:24+00:00"
+      "checked_at": "2026-12-31T20:56:17+00:00"
     },
     {
       "id": "course-72ebd1a7ea9cf9d21fe3040a",
@@ -1294,23 +1294,6 @@
       "checked_at": "2026-12-29T21:13:43+00:00"
     },
     {
-      "id": "course-7faeb55456172d4834d9a416",
-      "category": "courses",
-      "title": "IBM Full Stack Software Developer Professional Certificate",
-      "organization": "Coursera",
-      "url": "https://www.coursera.org/professional-certificates/ibm-full-stack-cloud-developer",
-      "tags": [
-        "Courses",
-        "Certificates",
-        "Online"
-      ],
-      "price_type": "Not listed",
-      "certificate": "Available; check credential conditions",
-      "status": "listed",
-      "deadline": null,
-      "checked_at": "2026-12-23T19:58:58+00:00"
-    },
-    {
       "id": "course-8147b828e5d7aae5d3a6a7cf",
       "category": "courses",
       "title": "Basics of Computer Networking",
@@ -1325,7 +1308,24 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:23+00:00"
+      "checked_at": "2026-12-31T20:56:16+00:00"
+    },
+    {
+      "id": "course-8322bb27effd09eeda8eb1e4",
+      "category": "courses",
+      "title": "Google UX Design Professional Certificate",
+      "organization": "Coursera",
+      "url": "https://www.coursera.org/professional-certificates/google-ux-design",
+      "tags": [
+        "Courses",
+        "Certificates",
+        "Online"
+      ],
+      "price_type": "Not listed",
+      "certificate": "Available; check credential conditions",
+      "status": "listed",
+      "deadline": null,
+      "checked_at": "2026-12-31T20:56:30+00:00"
     },
     {
       "id": "course-92a6541734944086a11a90a1",
@@ -1341,7 +1341,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:30+00:00"
+      "checked_at": "2026-12-31T20:56:24+00:00"
     },
     {
       "id": "course-92ea32cfeb7f14174bfaa3d5",
@@ -1374,7 +1374,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:26+00:00"
+      "checked_at": "2026-12-31T20:56:20+00:00"
     },
     {
       "id": "course-9d21bc1cd0c27930dc3b599d",
@@ -1391,7 +1391,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:23+00:00"
+      "checked_at": "2026-12-31T20:56:17+00:00"
     },
     {
       "id": "course-a4acc199c44cb8f3a615aa28",
@@ -1408,7 +1408,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:24+00:00"
+      "checked_at": "2026-12-31T20:56:18+00:00"
     },
     {
       "id": "course-a51e036ec86d50bb17506fc3",
@@ -1424,7 +1424,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:24+00:00"
+      "checked_at": "2026-12-31T20:56:17+00:00"
     },
     {
       "id": "course-afcaef097ca99aa9e4933aa9",
@@ -1441,7 +1441,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:24+00:00"
+      "checked_at": "2026-12-31T20:56:17+00:00"
     },
     {
       "id": "course-ba5446dee210b96c3e1d32de",
@@ -1458,7 +1458,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:24+00:00"
+      "checked_at": "2026-12-31T20:56:17+00:00"
     },
     {
       "id": "course-bf7c70aa7270ef91f5707ed3",
@@ -1475,7 +1475,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:23+00:00"
+      "checked_at": "2026-12-31T20:56:17+00:00"
     },
     {
       "id": "course-cf2780e5b60a6fdf46ac0dd9",
@@ -1492,7 +1492,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:26+00:00"
+      "checked_at": "2026-12-31T20:56:20+00:00"
     },
     {
       "id": "course-d558743a8ad5516d21194b6f",
@@ -1509,7 +1509,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:29+00:00"
+      "checked_at": "2026-12-31T20:56:26+00:00"
     },
     {
       "id": "course-d895ceff411fdd9c8a1ca235",
@@ -1543,7 +1543,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:29+00:00"
+      "checked_at": "2026-12-31T20:56:22+00:00"
     },
     {
       "id": "course-ee94e1f744523c5bd4a86051",
@@ -1560,7 +1560,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:23+00:00"
+      "checked_at": "2026-12-31T20:56:16+00:00"
     },
     {
       "id": "course-f1e424a4f5a9d56f57b47161",
@@ -1576,7 +1576,7 @@
       "certificate": "Not listed",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:27+00:00"
+      "checked_at": "2026-12-31T20:56:20+00:00"
     },
     {
       "id": "course-f7d63660ed428f370c81a50d",
@@ -1609,7 +1609,7 @@
       "certificate": "Available; check credential conditions",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:33+00:00"
+      "checked_at": "2026-12-31T20:56:28+00:00"
     },
     {
       "id": "course-fb71e2de8984163cac54cf57",
@@ -1640,7 +1640,7 @@
       "deadline": null,
       "event_date": "2027-01-09",
       "event_start": "2027-01-09T21:00:00+09:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-14d91f25ad50908c2a5d199c",
@@ -1655,7 +1655,7 @@
       "deadline": null,
       "event_date": "2027-01-09",
       "event_start": "2027-01-09T09:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-18f492cdebb4efc6a4198ac6",
@@ -1670,7 +1670,7 @@
       "deadline": null,
       "event_date": "2027-02-05",
       "event_start": "2027-02-05T06:30:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-1c75968c1aa3b94cb640c1bb",
@@ -1685,7 +1685,7 @@
       "deadline": null,
       "event_date": "2027-01-22",
       "event_start": "2027-01-22T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-1d232547a28568924f94814e",
@@ -1700,7 +1700,7 @@
       "deadline": null,
       "event_date": "2027-01-26",
       "event_start": "2027-01-26T04:30:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-28664c16d040b6f4a9446fa9",
@@ -1711,10 +1711,10 @@
       "tags": [
         "Workshops"
       ],
-      "status": "listed",
-      "deadline": null,
-      "event_date": null,
-      "checked_at": "2026-12-29T21:14:31+00:00"
+      "status": "deadline_confirmed",
+      "deadline": "2027-03-23",
+      "event_date": "2027-03-24",
+      "checked_at": "2026-12-31T20:56:42+00:00"
     },
     {
       "id": "event-2afc4d8002c2f77b505db77e",
@@ -1729,7 +1729,36 @@
       "deadline": null,
       "event_date": "2027-02-28",
       "event_start": "2027-02-28T13:00:00+09:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
+    },
+    {
+      "id": "event-327858fe8782c17c3bdadacd",
+      "category": "events",
+      "title": "Two Days Training Workshop on Scientific Writing with LaTeX",
+      "organization": "PASTIC",
+      "url": "https://pastic.gov.pk/TrainingsPortal/training/two-days-training-workshop-on-scientific-writing-with-latex-at-pastic-national-center-at-islamabad-from-20-january-2027-to-21-january-2027",
+      "tags": [
+        "Workshops"
+      ],
+      "status": "deadline_confirmed",
+      "deadline": "2027-01-20",
+      "event_date": "2027-01-20",
+      "checked_at": "2026-12-31T20:56:27+00:00"
+    },
+    {
+      "id": "event-34e2e3ec109696ff00326895",
+      "category": "events",
+      "title": "AtCoder Weekday Contest 0235 Beta",
+      "organization": "AtCoder",
+      "url": "https://atcoder.jp/contests/awc0235",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-01-01",
+      "event_start": "2027-01-01T20:00:00+09:00",
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-3b704bc1133dbd8b3e8f5786",
@@ -1743,22 +1772,22 @@
       "status": "listed",
       "deadline": null,
       "event_date": null,
-      "checked_at": "2026-12-29T21:14:14+00:00"
+      "checked_at": "2026-12-31T20:57:11+00:00"
     },
     {
-      "id": "event-4132c2c9e919c2baadb0f899",
+      "id": "event-3e8f58f005d606812409e4c4",
       "category": "events",
-      "title": "AtCoder Weekday Contest 0233 Beta",
-      "organization": "AtCoder",
-      "url": "https://atcoder.jp/contests/awc0233",
+      "title": "EHAX CTF 2027",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3522/",
       "tags": [
         "Competitions"
       ],
       "status": "event_date_confirmed",
       "deadline": null,
-      "event_date": "2026-12-30",
-      "event_start": "2026-12-30T20:00:00+09:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "event_date": "2027-02-27",
+      "event_start": "2027-02-27T06:30:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-4304cdfc58fa6a8e1464ab02",
@@ -1772,7 +1801,7 @@
       "status": "deadline_confirmed",
       "deadline": "2027-01-20",
       "event_date": "2027-01-20",
-      "checked_at": "2026-12-29T21:13:58+00:00"
+      "checked_at": "2026-12-31T20:56:30+00:00"
     },
     {
       "id": "event-4c5875d548911322470ba5c9",
@@ -1787,7 +1816,7 @@
       "deadline": null,
       "event_date": "2027-01-07",
       "event_start": "2027-01-07T14:35:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-4cf3bb550bd706c48ac38df1",
@@ -1802,7 +1831,7 @@
       "deadline": null,
       "event_date": "2027-01-23",
       "event_start": "2027-01-23T04:30:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-50927cd3c3adfb029b14af90",
@@ -1817,7 +1846,7 @@
       "deadline": null,
       "event_date": "2027-01-24",
       "event_start": "2027-01-24T21:00:00+09:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-55303a01ae1e10431bfd84dd",
@@ -1831,7 +1860,7 @@
       "status": "deadline_confirmed",
       "deadline": "2027-01-30",
       "event_date": "2027-02-01",
-      "checked_at": "2026-12-29T21:14:08+00:00"
+      "checked_at": "2026-12-31T20:56:39+00:00"
     },
     {
       "id": "event-5bb8577e6e44a7ffe34a92a4",
@@ -1846,7 +1875,7 @@
       "deadline": null,
       "event_date": "2027-01-05",
       "event_start": "2027-01-05T14:35:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-5de60edb0758b6bb0425247f",
@@ -1861,7 +1890,7 @@
       "deadline": null,
       "event_date": "2027-01-20",
       "event_start": "2027-01-20T15:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-722b8bd7dddaab85db111916",
@@ -1876,7 +1905,7 @@
       "deadline": null,
       "event_date": "2027-01-16",
       "event_start": "2027-01-16T12:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-73c8f5e3d9a77c1da5761882",
@@ -1891,7 +1920,7 @@
       "deadline": null,
       "event_date": "2027-01-12",
       "event_start": "2027-01-12T14:35:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-7828cfaff7358b8651a59277",
@@ -1906,7 +1935,7 @@
       "deadline": null,
       "event_date": "2027-02-27",
       "event_start": "2027-02-27T04:30:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-7b8f53acc4e423af00a9f39f",
@@ -1920,7 +1949,7 @@
       "status": "listed",
       "deadline": null,
       "event_date": null,
-      "checked_at": "2026-12-29T21:14:18+00:00"
+      "checked_at": "2026-12-31T20:57:15+00:00"
     },
     {
       "id": "event-84fad9dc586472aa8235c822",
@@ -1934,7 +1963,7 @@
       "status": "listed",
       "deadline": null,
       "event_date": null,
-      "checked_at": "2026-12-29T21:14:17+00:00"
+      "checked_at": "2026-12-31T20:57:13+00:00"
     },
     {
       "id": "event-9420bab3ac174932499e174e",
@@ -1949,7 +1978,7 @@
       "deadline": null,
       "event_date": "2027-01-09",
       "event_start": "2027-01-09T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-96ea7f70854668aab25967a3",
@@ -1963,7 +1992,7 @@
       "status": "event_date_confirmed",
       "deadline": null,
       "event_date": "2027-01-13",
-      "checked_at": "2026-12-29T21:15:24+00:00"
+      "checked_at": "2026-12-31T20:58:22+00:00"
     },
     {
       "id": "event-9b1ba683bbd00a774f60672a",
@@ -1977,7 +2006,7 @@
       "status": "listed",
       "deadline": null,
       "event_date": null,
-      "checked_at": "2026-12-29T21:13:26+00:00"
+      "checked_at": "2026-12-31T20:56:17+00:00"
     },
     {
       "id": "event-9b72b4a4d3baf042b213b7bb",
@@ -1992,7 +2021,22 @@
       "deadline": null,
       "event_date": "2027-01-02",
       "event_start": "2027-01-02T21:00:00+09:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
+    },
+    {
+      "id": "event-9cb36447b86b36aff6745790",
+      "category": "events",
+      "title": "FluffyOtterCTF",
+      "organization": "CTFtime",
+      "url": "https://ctftime.org/event/3561/",
+      "tags": [
+        "Competitions"
+      ],
+      "status": "event_date_confirmed",
+      "deadline": null,
+      "event_date": "2027-02-26",
+      "event_start": "2027-02-26T04:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-9ff88ec58151ba2e0779d59a",
@@ -2006,7 +2050,7 @@
       "status": "listed",
       "deadline": null,
       "event_date": null,
-      "checked_at": "2026-12-29T21:13:24+00:00"
+      "checked_at": "2026-12-31T20:56:18+00:00"
     },
     {
       "id": "event-a2051ebf5711d04ebd230112",
@@ -2021,7 +2065,7 @@
       "deadline": null,
       "event_date": "2027-01-11",
       "event_start": "2027-01-11T13:00:00+09:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-aa15bd1fd633ec21d0de5c19",
@@ -2036,7 +2080,7 @@
       "deadline": null,
       "event_date": "2027-01-15",
       "event_start": "2027-01-15T12:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-ac72903415cee2b7609f04e8",
@@ -2050,7 +2094,7 @@
       "status": "deadline_confirmed",
       "deadline": "2027-01-15",
       "event_date": "2027-01-16",
-      "checked_at": "2026-12-29T21:13:28+00:00"
+      "checked_at": "2026-12-31T20:56:22+00:00"
     },
     {
       "id": "event-c6dd82ebbb8300e81fb82b14",
@@ -2065,7 +2109,7 @@
       "deadline": null,
       "event_date": "2027-02-06",
       "event_start": "2027-02-05T19:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-c79fcdf192370e62a1ba1038",
@@ -2079,7 +2123,7 @@
       "status": "deadline_confirmed",
       "deadline": "2027-01-27",
       "event_date": "2027-01-27",
-      "checked_at": "2026-12-29T21:14:05+00:00"
+      "checked_at": "2026-12-31T20:56:36+00:00"
     },
     {
       "id": "event-cacf2bd3d6bbc97a02013908",
@@ -2093,7 +2137,7 @@
       "status": "listed",
       "deadline": null,
       "event_date": null,
-      "checked_at": "2026-12-29T21:14:16+00:00"
+      "checked_at": "2026-12-31T20:57:12+00:00"
     },
     {
       "id": "event-cf3f5c0c558190b44bfce1f4",
@@ -2108,7 +2152,7 @@
       "deadline": null,
       "event_date": "2027-01-02",
       "event_start": "2027-01-02T18:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-d496963f1114ee52a8c657f1",
@@ -2123,7 +2167,7 @@
       "deadline": null,
       "event_date": "2027-02-20",
       "event_start": "2027-02-20T01:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-da2d686c666149638b24d121",
@@ -2137,7 +2181,7 @@
       "status": "deadline_confirmed",
       "deadline": "2027-01-22",
       "event_date": "2027-01-22",
-      "checked_at": "2026-12-29T21:14:02+00:00"
+      "checked_at": "2026-12-31T20:56:34+00:00"
     },
     {
       "id": "event-de1513ddd757da05e8229e4a",
@@ -2152,21 +2196,7 @@
       "deadline": null,
       "event_date": "2027-02-20",
       "event_start": "2027-02-20T02:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
-    },
-    {
-      "id": "event-e025678441a972d15e046cef",
-      "category": "events",
-      "title": "SITED 2027",
-      "organization": "Punjab Tianjin University of Technology",
-      "url": "https://sited.ptut.edu.pk/dates-fees",
-      "tags": [
-        "Conferences"
-      ],
-      "status": "deadline_confirmed",
-      "deadline": "2026-12-31",
-      "event_date": null,
-      "checked_at": "2026-12-27T18:53:00+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-e7dcd4844617ba654b9a9298",
@@ -2181,7 +2211,7 @@
       "deadline": null,
       "event_date": "2027-01-30",
       "event_start": "2027-01-29T19:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-f2c0d094d430fcad48b1d648",
@@ -2196,7 +2226,7 @@
       "deadline": null,
       "event_date": "2027-01-17",
       "event_start": "2027-01-17T21:00:00+09:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-f8f0ff3de13d80685b3a9206",
@@ -2211,7 +2241,7 @@
       "deadline": null,
       "event_date": "2027-01-09",
       "event_start": "2027-01-09T15:00:00+09:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "event-fe0243fff3e54c3760b64d15",
@@ -2226,7 +2256,7 @@
       "deadline": null,
       "event_date": "2027-01-10",
       "event_start": "2027-01-10T21:00:00+09:00",
-      "checked_at": "2026-12-29T21:13:21+00:00"
+      "checked_at": "2026-12-31T20:56:14+00:00"
     },
     {
       "id": "greenhouse-banyancanopygroup-5316768007",
@@ -2241,7 +2271,7 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-12-11T14:30:45-05:00",
-      "checked_at": "2026-12-29T21:13:18+00:00",
+      "checked_at": "2026-12-31T20:56:12+00:00",
       "cities": [
         "Karachi"
       ],
@@ -2262,7 +2292,7 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-11-11T00:19:36-05:00",
-      "checked_at": "2026-12-29T21:13:18+00:00",
+      "checked_at": "2026-12-31T20:56:12+00:00",
       "cities": [
         "Lahore",
         "Karachi"
@@ -2284,7 +2314,7 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-12-23T07:31:13-05:00",
-      "checked_at": "2026-12-29T21:13:18+00:00",
+      "checked_at": "2026-12-31T20:56:12+00:00",
       "cities": [
         "Remote"
       ],
@@ -2305,7 +2335,7 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-12-11T09:34:47-05:00",
-      "checked_at": "2026-12-29T21:13:18+00:00",
+      "checked_at": "2026-12-31T20:56:12+00:00",
       "cities": [
         "Islamabad"
       ],
@@ -2326,7 +2356,7 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-12-22T06:37:04-05:00",
-      "checked_at": "2026-12-29T21:13:18+00:00",
+      "checked_at": "2026-12-31T20:56:12+00:00",
       "cities": [
         "Lahore",
         "Islamabad"
@@ -2348,7 +2378,7 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-11-21T05:45:13-05:00",
-      "checked_at": "2026-12-29T21:13:18+00:00",
+      "checked_at": "2026-12-31T20:56:12+00:00",
       "cities": [
         "Islamabad"
       ],
@@ -2371,7 +2401,7 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-11-10T12:37:24-05:00",
-      "checked_at": "2026-12-29T21:13:18+00:00",
+      "checked_at": "2026-12-31T20:56:12+00:00",
       "cities": [
         "Karachi"
       ],
@@ -2392,7 +2422,7 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-11-30T00:34:14-05:00",
-      "checked_at": "2026-12-29T21:13:18+00:00",
+      "checked_at": "2026-12-31T20:56:12+00:00",
       "cities": [
         "Islamabad"
       ],
@@ -2413,7 +2443,7 @@
       "status": "listed",
       "deadline": null,
       "source_updated": "2026-11-30T01:00:23-05:00",
-      "checked_at": "2026-12-29T21:13:18+00:00",
+      "checked_at": "2026-12-31T20:56:12+00:00",
       "cities": [
         "Karachi",
         "Islamabad"
@@ -2436,7 +2466,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-23T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "cities": [
         "Islamabad"
       ],
@@ -2457,33 +2487,55 @@
       "status": "aggregator_listing",
       "provider": "Jooble Pakistan",
       "deadline": null,
-      "source_updated": "2026-12-26T00:00:00+00:00",
-      "checked_at": "2026-12-27T18:52:57+00:00",
+      "source_updated": "2026-12-31T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
       "cities": [],
       "fields": [
         "Other"
       ]
     },
     {
-      "id": "jooble--1617040286476008869",
+      "id": "jooble--1283131110857756344",
       "category": "jobs",
-      "organization": "Bestax Chartered Accountants",
-      "title": "Trainee Accountant",
-      "location": "Lahore",
-      "url": "https://pk.jooble.org/jdp/-1617040286476008869",
+      "organization": "Fine",
+      "title": "NetixSol’s Premier Internship Program",
+      "location": "Faisalabad",
+      "url": "https://pk.jooble.org/jdp/-1283131110857756344",
       "tags": [
-        "Jobs"
+        "Internships"
       ],
       "status": "aggregator_listing",
       "provider": "Jooble Pakistan",
       "deadline": null,
-      "source_updated": "2026-12-17T00:00:00+00:00",
-      "checked_at": "2026-12-27T18:52:57+00:00",
+      "source_updated": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
+      "cities": [
+        "Faisalabad"
+      ],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
+      "id": "jooble--1283831105112996683",
+      "category": "jobs",
+      "organization": "CartCompound",
+      "title": "HR Internship",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/-1283831105112996683",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
       "cities": [
         "Lahore"
       ],
       "fields": [
-        "Other"
+        "Human Resources"
       ]
     },
     {
@@ -2500,7 +2552,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-22T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:19+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
       "cities": [
         "Lahore"
       ],
@@ -2509,25 +2561,23 @@
       ]
     },
     {
-      "id": "jooble--4089596295098742875",
+      "id": "jooble--2737804162384990454",
       "category": "jobs",
-      "organization": "The Xpert Solutions",
-      "title": "Search Engine Optimization Internship Jobs in Lahore, Pakistan",
-      "location": "Lahore",
-      "url": "https://pk.jooble.org/jdp/-4089596295098742875",
+      "organization": "Canonical",
+      "title": "Graduate Software Engineer",
+      "location": "Work from home",
+      "url": "https://pk.jooble.org/jdp/-2737804162384990454",
       "tags": [
-        "Internships"
+        "Jobs"
       ],
       "status": "aggregator_listing",
       "provider": "Jooble Pakistan",
       "deadline": null,
-      "source_updated": "2026-12-15T00:00:00+00:00",
-      "checked_at": "2026-12-27T18:52:57+00:00",
-      "cities": [
-        "Lahore"
-      ],
+      "source_updated": "2026-12-19T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
+      "cities": [],
       "fields": [
-        "Marketing & Sales"
+        "IT & Software"
       ]
     },
     {
@@ -2565,8 +2615,8 @@
       "status": "aggregator_listing",
       "provider": "Jooble Pakistan",
       "deadline": null,
-      "source_updated": "2026-12-25T19:14:31.507000+00:00",
-      "checked_at": "2026-12-29T21:13:20+00:00",
+      "source_updated": "2026-12-30T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
       "cities": [],
       "fields": [
         "IT & Software"
@@ -2586,8 +2636,30 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-29T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:20+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "cities": [],
+      "fields": [
+        "IT & Software"
+      ]
+    },
+    {
+      "id": "jooble--5995201796530171725",
+      "category": "jobs",
+      "organization": "Websphere Hub",
+      "title": "Junior WordPress Developer",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/-5995201796530171725",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
+      "cities": [
+        "Lahore"
+      ],
       "fields": [
         "IT & Software"
       ]
@@ -2606,7 +2678,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-27T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:19+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
       "cities": [],
       "fields": [
         "Healthcare",
@@ -2634,25 +2706,47 @@
       ]
     },
     {
-      "id": "jooble--7367379985508264329",
+      "id": "jooble--6996479356127499332",
       "category": "jobs",
-      "organization": "Arkhitech",
-      "title": "Internship - Marketing and Sales",
+      "organization": "Punjab Land Records Authority (PLRA)",
+      "title": "PLRA Internship 2026-27 in Lahore: Paid IT Internship for Fresh Graduates (Up to Rs 50,000 per Month)",
       "location": "Lahore",
-      "url": "https://pk.jooble.org/jdp/-7367379985508264329",
+      "url": "https://pk.jooble.org/jdp/-6996479356127499332",
       "tags": [
         "Internships"
       ],
       "status": "aggregator_listing",
       "provider": "Jooble Pakistan",
       "deadline": null,
-      "source_updated": "2026-12-27T00:00:00+00:00",
-      "checked_at": "2026-12-27T18:52:57+00:00",
+      "source_updated": "2026-12-18T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "cities": [
         "Lahore"
       ],
       "fields": [
-        "Marketing & Sales"
+        "IT & Software"
+      ]
+    },
+    {
+      "id": "jooble--724408575430783784",
+      "category": "jobs",
+      "organization": "JobsterX, a SkillsterX FZ-LLC company",
+      "title": "Remote Internship Entry PKR 25k, 45k",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/-724408575430783784",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Other"
       ]
     },
     {
@@ -2699,6 +2793,26 @@
       ]
     },
     {
+      "id": "jooble--8222079070152060374",
+      "category": "jobs",
+      "organization": "Ghost Ace",
+      "title": "Junior Software Developer",
+      "location": "Work from home",
+      "url": "https://pk.jooble.org/jdp/-8222079070152060374",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-31T00:01:03.693590+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
+      "cities": [],
+      "fields": [
+        "IT & Software"
+      ]
+    },
+    {
       "id": "jooble--8338893822095854268",
       "category": "jobs",
       "organization": "Careem",
@@ -2711,11 +2825,55 @@
       "status": "aggregator_listing",
       "provider": "Jooble Pakistan",
       "deadline": null,
-      "source_updated": "2026-12-25T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "source_updated": "2026-12-30T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "cities": [],
       "fields": [
         "IT & Software"
+      ]
+    },
+    {
+      "id": "jooble--8705493091004926375",
+      "category": "jobs",
+      "organization": "CartCompound",
+      "title": "SEO Internship",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/-8705493091004926375",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Marketing & Sales"
+      ]
+    },
+    {
+      "id": "jooble--8911951156095878490",
+      "category": "jobs",
+      "organization": "iGATE Technology",
+      "title": "Junior Executive ERP",
+      "location": "Sialkot",
+      "url": "https://pk.jooble.org/jdp/-8911951156095878490",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-29T11:07:55.747000+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
+      "cities": [
+        "Sialkot"
+      ],
+      "fields": [
+        "Other"
       ]
     },
     {
@@ -2732,7 +2890,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-28T19:41:19.605008+00:00",
-      "checked_at": "2026-12-29T21:13:20+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
       "cities": [
         "Faisalabad"
       ],
@@ -2775,8 +2933,8 @@
       "status": "aggregator_listing",
       "provider": "Jooble Pakistan",
       "deadline": null,
-      "source_updated": "2026-12-26T00:00:00+00:00",
-      "checked_at": "2026-12-27T18:52:57+00:00",
+      "source_updated": "2026-12-31T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
       "cities": [],
       "fields": [
         "Other"
@@ -2796,7 +2954,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-28T19:10:30.367000+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "cities": [],
       "fields": [
         "IT & Software",
@@ -2817,7 +2975,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-22T11:59:25.694003+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "cities": [
         "Lahore"
       ],
@@ -2826,9 +2984,52 @@
       ]
     },
     {
+      "id": "jooble-1721555077307215647",
+      "category": "jobs",
+      "organization": "Axotech",
+      "title": "Remote Brand Storytelling & Design Intern",
+      "location": "Pakistan",
+      "url": "https://pk.jooble.org/jdp/1721555077307215647",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-30T19:09:07.913000+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
+      "cities": [],
+      "fields": [
+        "Marketing & Sales",
+        "Design & Creative"
+      ]
+    },
+    {
+      "id": "jooble-1752081799345219357",
+      "category": "jobs",
+      "organization": "Bureau Veritas Group",
+      "title": "Junior Reliability Engineer",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/1752081799345219357",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-22T11:59:25.665800+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Engineering"
+      ]
+    },
+    {
       "id": "jooble-1847248268578895845",
       "category": "jobs",
-      "organization": "Act International",
+      "organization": "ACT",
       "title": "4-Week Summer Internship Program 2026",
       "location": "Pakistan",
       "url": "https://pk.jooble.org/jdp/1847248268578895845",
@@ -2839,19 +3040,19 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-28T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:19+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
       "cities": [],
       "fields": [
         "Other"
       ]
     },
     {
-      "id": "jooble-1971626725268325939",
+      "id": "jooble-1983049362905403683",
       "category": "jobs",
-      "organization": "JobsterX, a SkillsterX FZ-LLC company",
-      "title": "Remote Internship Entry PKR 25k, 45k",
+      "organization": "Fine",
+      "title": "Paid Internship for fresh Graduates 2026",
       "location": "Lahore",
-      "url": "https://pk.jooble.org/jdp/1971626725268325939",
+      "url": "https://pk.jooble.org/jdp/1983049362905403683",
       "tags": [
         "Internships"
       ],
@@ -2859,7 +3060,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-22T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "cities": [
         "Lahore"
       ],
@@ -2868,22 +3069,22 @@
       ]
     },
     {
-      "id": "jooble-2446593190648264369",
+      "id": "jooble-209462746699749533",
       "category": "jobs",
-      "organization": "Digital Auxilius",
-      "title": "Junior Performance Marketer",
-      "location": "Karachi",
-      "url": "https://pk.jooble.org/jdp/2446593190648264369",
+      "organization": "CartCompound",
+      "title": "Sales Internship",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/209462746699749533",
       "tags": [
-        "Jobs"
+        "Internships"
       ],
       "status": "aggregator_listing",
       "provider": "Jooble Pakistan",
       "deadline": null,
-      "source_updated": "2026-12-24T00:00:00+00:00",
-      "checked_at": "2026-12-27T18:52:57+00:00",
+      "source_updated": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
       "cities": [
-        "Karachi"
+        "Lahore"
       ],
       "fields": [
         "Marketing & Sales"
@@ -2892,7 +3093,7 @@
     {
       "id": "jooble-269160509539001735",
       "category": "jobs",
-      "organization": "Ridge",
+      "organization": "Ridge.",
       "title": "Climate Finance Venture Builder — Graduate / Intern",
       "location": "Pakistan",
       "url": "https://pk.jooble.org/jdp/269160509539001735",
@@ -2903,10 +3104,32 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-28T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:20+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "cities": [],
       "fields": [
         "Finance & Accounting"
+      ]
+    },
+    {
+      "id": "jooble-3779206876079917521",
+      "category": "jobs",
+      "organization": "Fine",
+      "title": "Descon Oxychem Graduate Trainee Program 2026",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/3779206876079917521",
+      "tags": [
+        "Jobs"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Other"
       ]
     },
     {
@@ -2953,6 +3176,28 @@
       ]
     },
     {
+      "id": "jooble-4529992334992667172",
+      "category": "jobs",
+      "organization": "A.F.Ferguson & Co. Chartered Accountants",
+      "title": "Intern/Trainee",
+      "location": "Karachi",
+      "url": "https://pk.jooble.org/jdp/4529992334992667172",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-30T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
+      "cities": [
+        "Karachi"
+      ],
+      "fields": [
+        "Other"
+      ]
+    },
+    {
       "id": "jooble-4561517215186669712",
       "category": "jobs",
       "organization": "HBL",
@@ -2965,8 +3210,8 @@
       "status": "aggregator_listing",
       "provider": "Jooble Pakistan",
       "deadline": null,
-      "source_updated": "2026-12-25T19:14:35.517000+00:00",
-      "checked_at": "2026-12-29T21:13:20+00:00",
+      "source_updated": "2026-12-30T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
       "cities": [],
       "fields": [
         "IT & Software"
@@ -2986,7 +3231,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-29T19:11:02.073000+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "cities": [],
       "fields": [
         "Engineering"
@@ -3035,6 +3280,28 @@
       ]
     },
     {
+      "id": "jooble-6243649330097650516",
+      "category": "jobs",
+      "organization": "CartCompound",
+      "title": "Content Internship",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/6243649330097650516",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Design & Creative"
+      ]
+    },
+    {
       "id": "jooble-6331244954721770585",
       "category": "jobs",
       "organization": "Vidizmo",
@@ -3077,9 +3344,31 @@
       ]
     },
     {
+      "id": "jooble-7009519767294452474",
+      "category": "jobs",
+      "organization": "CartCompound",
+      "title": "AI Internship",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/7009519767294452474",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "IT & Software"
+      ]
+    },
+    {
       "id": "jooble-7204565432333429099",
       "category": "jobs",
-      "organization": "Ridge",
+      "organization": "Ridge.",
       "title": "Graduate / Intern",
       "location": "Pakistan",
       "url": "https://pk.jooble.org/jdp/7204565432333429099",
@@ -3090,7 +3379,7 @@
       "provider": "Jooble Pakistan",
       "deadline": null,
       "source_updated": "2026-12-28T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:20+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "cities": [],
       "fields": [
         "Other"
@@ -3109,13 +3398,35 @@
       "status": "aggregator_listing",
       "provider": "Jooble Pakistan",
       "deadline": null,
-      "source_updated": "2026-12-22T11:44:32.636927+00:00",
-      "checked_at": "2026-12-29T21:13:20+00:00",
+      "source_updated": "2026-12-24T11:41:20.209913+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
       "cities": [
         "Lahore"
       ],
       "fields": [
         "Business & Management"
+      ]
+    },
+    {
+      "id": "jooble-7794401526149262861",
+      "category": "jobs",
+      "organization": "CartCompound",
+      "title": "Design Internship",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/7794401526149262861",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Design & Creative"
       ]
     },
     {
@@ -3136,6 +3447,28 @@
       "cities": [],
       "fields": [
         "Other"
+      ]
+    },
+    {
+      "id": "jooble-8950650706278686153",
+      "category": "jobs",
+      "organization": "CartCompound",
+      "title": "Marketing Internship",
+      "location": "Lahore",
+      "url": "https://pk.jooble.org/jdp/8950650706278686153",
+      "tags": [
+        "Internships"
+      ],
+      "status": "aggregator_listing",
+      "provider": "Jooble Pakistan",
+      "deadline": null,
+      "source_updated": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:13+00:00",
+      "cities": [
+        "Lahore"
+      ],
+      "fields": [
+        "Marketing & Sales"
       ]
     },
     {
@@ -3167,7 +3500,7 @@
       "url": "https://smu.punjab.gov.pk/apni-chat-apna-ghar-program",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:28+00:00"
+      "checked_at": "2026-12-31T20:56:22+00:00"
     },
     {
       "id": "scheme-2d031c9fbf31d05638ae3773",
@@ -3178,7 +3511,7 @@
       "url": "https://smu.punjab.gov.pk/cm-nigheban-card-program",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:48+00:00"
+      "checked_at": "2026-12-31T20:56:43+00:00"
     },
     {
       "id": "scheme-68f36090a6f611f8f3f0f45d",
@@ -3189,7 +3522,7 @@
       "url": "https://smu.punjab.gov.pk/cm-punjab-livestock-card-scheme",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:44+00:00"
+      "checked_at": "2026-12-31T20:56:39+00:00"
     },
     {
       "id": "scheme-6f1717c1e101879013bafbc4",
@@ -3200,7 +3533,7 @@
       "url": "https://smu.punjab.gov.pk/cm-free-solar-panel-scheme",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:29+00:00"
+      "checked_at": "2026-12-31T20:56:22+00:00"
     },
     {
       "id": "scheme-7b3ce92963e932ab6cf63258",
@@ -3211,7 +3544,7 @@
       "url": "https://smu.punjab.gov.pk/himmat-card",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:46+00:00"
+      "checked_at": "2026-12-31T20:56:41+00:00"
     },
     {
       "id": "scheme-b4aaca1449b40559a0af77d7",
@@ -3222,7 +3555,7 @@
       "url": "https://www.bisp.gov.pk/Detail/YTgzNjkxM2YtN2ViMC00MjA5LWI0MDMtNzM4ZWJmMGVlNzc5",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:28+00:00"
+      "checked_at": "2026-12-31T20:56:21+00:00"
     },
     {
       "id": "scheme-bc21c0f98f92a7a0751bcd3a",
@@ -3233,7 +3566,7 @@
       "url": "https://smu.punjab.gov.pk/kissan-card",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:53+00:00"
+      "checked_at": "2026-12-31T20:56:49+00:00"
     },
     {
       "id": "scheme-d3c89be335c0ef42110e09cf",
@@ -3244,7 +3577,7 @@
       "url": "https://smu.punjab.gov.pk/cm-green-tractor-scheme",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:51+00:00"
+      "checked_at": "2026-12-31T20:56:47+00:00"
     },
     {
       "id": "scheme-e3d1cb58b30636c0fd6b6bce",
@@ -3255,7 +3588,7 @@
       "url": "https://sindhyouthcard.gos.pk/",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:23+00:00"
+      "checked_at": "2026-12-31T20:56:17+00:00"
     },
     {
       "id": "scheme-ed05086bb6bfb172565cb53a",
@@ -3266,7 +3599,7 @@
       "url": "https://digibizz.gob.pk/",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:26+00:00"
+      "checked_at": "2026-12-31T20:56:20+00:00"
     },
     {
       "id": "scheme-fafba0858ebce3f5bba5196b",
@@ -3277,7 +3610,7 @@
       "url": "https://smu.punjab.gov.pk/internship-scheme-for-agriculture-graduates",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:57+00:00"
+      "checked_at": "2026-12-31T20:56:53+00:00"
     },
     {
       "id": "scheme-fd694bb144a11bf25e601d31",
@@ -3288,7 +3621,7 @@
       "url": "https://smu.punjab.gov.pk/cm-punjab-laptop-scheme-2025",
       "status": "listed",
       "deadline": null,
-      "checked_at": "2026-12-29T21:13:38+00:00"
+      "checked_at": "2026-12-31T20:56:32+00:00"
     },
     {
       "id": "scholarship-03238f4d7bdb3376d0588ea4",
@@ -3302,38 +3635,7 @@
       ],
       "status": "deadline_confirmed",
       "deadline": "2027-01-15",
-      "checked_at": "2026-12-29T21:13:27+00:00"
-    },
-    {
-      "id": "scholarship-1e41d5b54951864b22d731aa",
-      "category": "scholarships",
-      "title": "Khyber Pakhtunkhwa Education Foundation",
-      "organization": "Khyber Pakhtunkhwa Education Foundation",
-      "url": "https://ef.kp.gov.pk/scholarship/merit_cum_inaffordability",
-      "scope": "National",
-      "tags": [
-        "BS",
-        "MS"
-      ],
-      "status": "deadline_confirmed",
-      "deadline": "2026-12-31",
-      "checked_at": "2026-12-29T21:13:45+00:00"
-    },
-    {
-      "id": "scholarship-865907652abc79050ffcc970",
-      "category": "scholarships",
-      "title": "PEEF Scholarship — COMSATS University Islamabad (Lahore Campus)",
-      "organization": "COMSATS University Islamabad (Lahore Campus)",
-      "scope": "National",
-      "url": "https://lahore.comsats.edu.pk/new/news/announcement-of-peef-need-based-scholarship-fall-2026-intake",
-      "tags": [
-        "BS",
-        "MS",
-        "PhD"
-      ],
-      "deadline": "2026-12-31",
-      "status": "deadline_confirmed",
-      "checked_at": "2026-12-29T21:13:31+00:00"
+      "checked_at": "2026-12-31T20:56:22+00:00"
     },
     {
       "id": "scholarship-a4cd9413e875a04900bcc73a",
@@ -3349,7 +3651,7 @@
       ],
       "status": "deadline_confirmed",
       "deadline": "2027-01-05",
-      "checked_at": "2026-12-29T21:13:53+00:00"
+      "checked_at": "2026-12-31T20:56:46+00:00"
     },
     {
       "id": "tech-018aafb49a16e42e3851c205",
@@ -3362,20 +3664,6 @@
       ],
       "status": "published",
       "published_at": "2026-12-28T21:27:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-02ad8e7066738cfb3523068e",
-      "category": "technology",
-      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-      "organization": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
-      "tags": [
-        "Security"
-      ],
-      "status": "published",
-      "published_at": "2026-12-16T14:00:00+00:00",
       "checked_at": "2026-12-29T21:13:21+00:00",
       "deadline": null
     },
@@ -3404,7 +3692,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-28T15:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -3507,6 +3795,20 @@
       "deadline": null
     },
     {
+      "id": "tech-15b0eb49a46e101e2b92c0a4",
+      "category": "technology",
+      "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-29T19:50:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
+      "deadline": null
+    },
+    {
       "id": "tech-1b0da5d19c422a2b0fdd1cdf",
       "category": "technology",
       "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
@@ -3546,21 +3848,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-22T16:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-1f799485aff43d4969e24734",
-      "category": "technology",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "organization": "Apple Newsroom",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "tags": [
-        "Hardware"
-      ],
-      "status": "published",
-      "published_at": "2026-12-16T14:15:02+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -3575,21 +3863,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-29T16:05:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-21f8014500f758da61894386",
-      "category": "technology",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "organization": "Hugging Face",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "tags": [
-        "AI"
-      ],
-      "status": "published",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -3604,34 +3878,6 @@
       "status": "published",
       "published_at": "2026-12-21T14:52:36+00:00",
       "checked_at": "2026-12-21T18:01:04+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-23c29174a55229308de7fbc5",
-      "category": "technology",
-      "title": "Apple Home Collection available starting today",
-      "organization": "Apple Newsroom",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-      "tags": [
-        "Hardware"
-      ],
-      "status": "published",
-      "published_at": "2026-12-16T13:59:05+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-26040c66e29ca444920fb7a5",
-      "category": "technology",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "organization": "Hugging Face",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "tags": [
-        "AI"
-      ],
-      "status": "published",
-      "published_at": "2026-12-17T19:24:18+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
       "deadline": null
     },
     {
@@ -3659,7 +3905,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-23T02:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -3688,7 +3934,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-22T14:30:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -3702,7 +3948,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-29T17:00:13+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -3744,7 +3990,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-29T15:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -3762,6 +4008,20 @@
       "deadline": null
     },
     {
+      "id": "tech-3ca67f596e0ba31678ed4523",
+      "category": "technology",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "tags": [
+        "Security"
+      ],
+      "status": "published",
+      "published_at": "2026-12-30T17:05:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
+      "deadline": null
+    },
+    {
       "id": "tech-3df0162a4f68cdb9525d10c6",
       "category": "technology",
       "title": "Bringing real-time security oversight to AI agents",
@@ -3773,35 +4033,35 @@
       ],
       "status": "published",
       "published_at": "2026-12-22T14:02:46+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
-      "id": "tech-41ca1e71c1d1023b9e2cd0d5",
+      "id": "tech-3e567ddae446f2b870d4f2e7",
       "category": "technology",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "organization": "Hugging Face",
-      "url": "https://huggingface.co/blog/smolswarm",
+      "title": "AI is coming up with math that even experts find strange",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "tags": [
         "AI"
       ],
       "status": "published",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "published_at": "2026-12-31T19:27:58+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
-      "id": "tech-42bffd18f024d576f088c7aa",
+      "id": "tech-41797a876fb34a8c2939c5fe",
       "category": "technology",
-      "title": "Generate more AI videos in Google Vids through January 31",
-      "organization": "Google",
-      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "title": "Amazon Connect Customer now supports proficiency levels from 0 to 10",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/",
       "tags": [
-        "AI"
+        "Software"
       ],
       "status": "published",
-      "published_at": "2026-12-16T17:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "published_at": "2026-12-31T19:46:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -3829,7 +4089,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-21T06:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -3885,7 +4145,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-22T19:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -3899,7 +4159,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-23T20:11:04+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -3914,7 +4174,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-22T17:10:18+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -3943,7 +4203,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-23T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -3971,7 +4231,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-21T17:08:49+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -3999,20 +4259,6 @@
       ],
       "status": "published",
       "published_at": "2026-12-28T20:33:01+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-573b9c4505cf02a0f74aee5b",
-      "category": "technology",
-      "title": "A new fund to help scientists validate AI-generated ideas",
-      "organization": "Google",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-      "tags": [
-        "AI"
-      ],
-      "status": "published",
-      "published_at": "2026-12-17T17:00:00+00:00",
       "checked_at": "2026-12-29T21:13:21+00:00",
       "deadline": null
     },
@@ -4055,7 +4301,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-21T20:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4070,20 +4316,6 @@
       "status": "published",
       "published_at": "2026-12-21T14:34:10+00:00",
       "checked_at": "2026-12-21T18:01:04+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-5b5a97fd8aed472f4f9fbe1a",
-      "category": "technology",
-      "title": "A year in milliseconds: 2026 Radar Year in Review",
-      "organization": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-      "tags": [
-        "Security"
-      ],
-      "status": "published",
-      "published_at": "2026-12-16T14:01:07+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
       "deadline": null
     },
     {
@@ -4143,20 +4375,6 @@
       "deadline": null
     },
     {
-      "id": "tech-5beef147a7815df463331e9f",
-      "category": "technology",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "organization": "NVIDIA",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "tags": [
-        "AI"
-      ],
-      "status": "published",
-      "published_at": "2026-12-17T17:00:35+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
       "id": "tech-5deaeedc4f145dbf66cdcd68",
       "category": "technology",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -4167,21 +4385,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-18T16:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-5f9ed9728d5f8b83c8c763e4",
-      "category": "technology",
-      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-      "organization": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-      "tags": [
-        "Security"
-      ],
-      "status": "published",
-      "published_at": "2026-12-16T14:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4195,7 +4399,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-18T16:45:08+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4251,7 +4455,21 @@
       ],
       "status": "published",
       "published_at": "2026-12-21T18:12:39+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-6786eb116754e9ca52901609",
+      "category": "technology",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-30T00:02:26+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4265,7 +4483,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4279,7 +4497,21 @@
       ],
       "status": "published",
       "published_at": "2026-12-29T16:17:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-6d27551caca933060fb2715d",
+      "category": "technology",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-31T18:30:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4307,7 +4539,21 @@
       ],
       "status": "published",
       "published_at": "2026-12-21T05:44:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-789ba53d43d9107d8a3178d5",
+      "category": "technology",
+      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-31T16:10:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4335,7 +4581,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-21T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4349,7 +4595,21 @@
       ],
       "status": "published",
       "published_at": "2026-12-23T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-7ca95bed5b76980a4226ef5e",
+      "category": "technology",
+      "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+      "organization": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-29T17:10:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4391,7 +4651,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-29T16:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4409,20 +4669,6 @@
       "deadline": null
     },
     {
-      "id": "tech-87588e29dd0215bb95082882",
-      "category": "technology",
-      "title": "Global post-election report",
-      "organization": "OpenAI",
-      "url": "https://openai.com/index/global-post-election-report",
-      "tags": [
-        "AI"
-      ],
-      "status": "published",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
-      "deadline": null
-    },
-    {
       "id": "tech-88243b2551bd3a7bd598ae39",
       "category": "technology",
       "title": "How we built Intelligent UI in ChatGPT",
@@ -4433,7 +4679,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-18T08:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4447,7 +4693,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-18T11:30:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4475,7 +4721,21 @@
       ],
       "status": "published",
       "published_at": "2026-12-21T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-8d63cb3f561577088edd696b",
+      "category": "technology",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "tags": [
+        "Software"
+      ],
+      "status": "published",
+      "published_at": "2026-12-30T15:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4503,7 +4763,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-29T15:45:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4532,21 +4792,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-21T14:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-995fb32450b59999efcb1b63",
-      "category": "technology",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "organization": "Hugging Face",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "tags": [
-        "AI"
-      ],
-      "status": "published",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4574,7 +4820,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-27T14:50:31+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4592,20 +4838,6 @@
       "deadline": null
     },
     {
-      "id": "tech-a9e79e8ade0e86345d99eb78",
-      "category": "technology",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "organization": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "tags": [
-        "AI"
-      ],
-      "status": "published",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
-      "deadline": null
-    },
-    {
       "id": "tech-aacd68ed9417fa86b04fc4c5",
       "category": "technology",
       "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
@@ -4617,6 +4849,20 @@
       "status": "published",
       "published_at": "2026-12-18T16:00:00+00:00",
       "checked_at": "2026-12-21T18:01:04+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-abdceff32b3e1f275acb1a64",
+      "category": "technology",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "organization": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-30T15:27:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4672,21 +4918,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-29T20:15:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-b274f631b75044d1dbb70e34",
-      "category": "technology",
-      "title": "Hugging Face Memo Series",
-      "organization": "Hugging Face",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "tags": [
-        "AI"
-      ],
-      "status": "published",
-      "published_at": "2026-12-16T12:20:44+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4742,7 +4974,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-23T22:23:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4785,7 +5017,21 @@
       ],
       "status": "published",
       "published_at": "2026-12-22T12:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
+      "deadline": null
+    },
+    {
+      "id": "tech-bd9980bea6647d2dc4f8e89d",
+      "category": "technology",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "organization": "Hugging Face",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "tags": [
+        "AI"
+      ],
+      "status": "published",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4817,20 +5063,6 @@
       "deadline": null
     },
     {
-      "id": "tech-bea70d313b760d68580b38d4",
-      "category": "technology",
-      "title": "Watch the 2026 MLS Cup live on Apple TV",
-      "organization": "Apple Newsroom",
-      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
-      "tags": [
-        "Hardware"
-      ],
-      "status": "published",
-      "published_at": "2026-12-17T14:59:13+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
       "id": "tech-c03fc58929f7997f78129db1",
       "category": "technology",
       "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
@@ -4855,21 +5087,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-29T18:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-ca276324674d4982b2afdf50",
-      "category": "technology",
-      "title": "Providing schools and parents controls for AI products",
-      "organization": "Google",
-      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
-      "tags": [
-        "AI"
-      ],
-      "status": "published",
-      "published_at": "2026-12-16T16:16:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4883,7 +5101,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-24T18:09:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -4954,7 +5172,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-28T18:31:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -5038,7 +5256,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-22T20:50:57+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -5052,7 +5270,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-21T14:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -5066,7 +5284,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-24T08:30:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -5084,20 +5302,6 @@
       "deadline": null
     },
     {
-      "id": "tech-e5453592470cc1dfb238e90b",
-      "category": "technology",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "organization": "Google",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "tags": [
-        "Software"
-      ],
-      "status": "published",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
       "id": "tech-e758e3490219672525c6f24c",
       "category": "technology",
       "title": "How we built UDP flood protection for Cloudflare Realtime",
@@ -5108,7 +5312,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-22T18:28:16+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -5140,50 +5344,6 @@
       "deadline": null
     },
     {
-      "id": "tech-ebba7d7b1d91adf38a1cb81d",
-      "category": "technology",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "organization": "Google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "tags": [
-        "AI",
-        "Security"
-      ],
-      "status": "published",
-      "published_at": "2026-12-16T16:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-ec20092f3711ddfada3f3af4",
-      "category": "technology",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "organization": "Google DeepMind",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "tags": [
-        "AI",
-        "Security"
-      ],
-      "status": "published",
-      "published_at": "2026-12-16T16:00:35+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-ee706ac258555a120e8475b6",
-      "category": "technology",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "organization": "Hugging Face",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "tags": [
-        "AI"
-      ],
-      "status": "published",
-      "published_at": "2026-12-17T17:52:43+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
       "id": "tech-f0c964929710eeccb08922d4",
       "category": "technology",
       "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
@@ -5194,7 +5354,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-23T20:37:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -5208,7 +5368,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-22T00:00:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -5222,21 +5382,7 @@
       ],
       "status": "published",
       "published_at": "2026-12-23T18:11:00+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-f2fa605e58ec3ccf4577111f",
-      "category": "technology",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "organization": "Google DeepMind",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "tags": [
-        "AI"
-      ],
-      "status": "published",
-      "published_at": "2026-12-16T20:03:38+00:00",
-      "checked_at": "2026-12-29T21:13:21+00:00",
+      "checked_at": "2026-12-31T20:56:14+00:00",
       "deadline": null
     },
     {
@@ -5251,20 +5397,6 @@
       "status": "published",
       "published_at": "2026-12-21T23:31:00+00:00",
       "checked_at": "2026-12-23T19:58:45+00:00",
-      "deadline": null
-    },
-    {
-      "id": "tech-f6ccd34c0e4f46bead9b8319",
-      "category": "technology",
-      "title": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
-      "organization": "Google",
-      "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
-      "tags": [
-        "Software"
-      ],
-      "status": "published",
-      "published_at": "2026-12-16T14:00:00+00:00",
-      "checked_at": "2026-12-21T18:01:04+00:00",
       "deadline": null
     },
     {
@@ -5351,29 +5483,12 @@
       ],
       "status": "deadline_confirmed",
       "deadline": "2027-01-04",
-      "checked_at": "2026-12-29T21:13:40+00:00",
+      "checked_at": "2026-12-31T20:56:31+00:00",
       "source_domain": "comsats.edu.pk",
       "sector": "Government",
       "cities": [
         "Lahore"
       ]
-    },
-    {
-      "id": "university-97999c5dc4b6dba23ef9d2d8",
-      "category": "admissions",
-      "title": "Beaconhouse National University — Admission application deadline",
-      "organization": "Beaconhouse National University",
-      "location": "Pakistan",
-      "url": "https://bnu.edu.pk/admissions-schedule",
-      "tags": [
-        "BS"
-      ],
-      "status": "deadline_confirmed",
-      "deadline": "2026-12-31",
-      "checked_at": "2026-12-29T21:13:41+00:00",
-      "source_domain": "bnu.edu.pk",
-      "sector": "Private",
-      "cities": []
     }
   ]
 }
